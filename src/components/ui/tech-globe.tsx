@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useMemo, useState, createContext, useContext } from "react";
 import { useTheme } from "next-themes";
-import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Canvas, useFrame } from "@react-three/fiber";
 import { OrbitControls, Html, Sphere } from "@react-three/drei";
 import * as ONE from "three";
 import {
@@ -14,13 +14,8 @@ import {
     SiPython,
     SiPostgresql,
     SiSupabase,
-    SiPrisma,
-    SiGit,
     SiDocker,
-    SiAwslambda,
     SiFigma,
-    SiThreedotjs,
-    SiGraphql,
     SiGithub,
     SiFlutter,
     SiSwift,
@@ -208,7 +203,6 @@ function MobileProjectDisplay() {
 
 function TechSphere() {
     const groupRef = useRef<ONE.Group>(null);
-    const { viewport } = useThree();
     const { hoveredTech } = useContext(HoverContext);
     const { theme } = useTheme();
     const isDark = theme === "dark";
@@ -234,7 +228,7 @@ function TechSphere() {
         return points;
     }, []);
 
-    useFrame((state) => {
+    useFrame(() => {
         if (groupRef.current) {
             // Auto rotation - pause when hovering over an icon
             if (!hoveredTech) {
@@ -324,7 +318,7 @@ function ProjectDisplay() {
                                 words={projectTitles}
                                 interval={2000}
                                 animationDuration={0.6}
-                                className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-pink-500 to-blue-500"
+                                className="brand-gradient"
                             />
                         </div>
                         <p className="text-xs sm:text-sm text-neutral-500">
@@ -401,12 +395,12 @@ export function TechGlobe() {
 
     return (
         <HoverContext.Provider value={{ hoveredTech, setHoveredTech }}>
-            <section id="skills" className="min-h-screen w-full bg-neutral-50 dark:bg-neutral-950 relative overflow-hidden py-16 lg:py-0">
+            <section id="skills" className="min-h-screen w-full bg-brand/5 dark:bg-neutral-950 relative overflow-hidden py-16 lg:py-0">
                 {/* Section Header */}
                 <div className="relative lg:absolute top-0 lg:top-20 left-0 right-0 z-10 text-center space-y-2 lg:space-y-4 px-4 mb-8 lg:mb-0 pointer-events-none">
                     <p className="text-xs sm:text-sm font-bold tracking-widest text-neutral-500 uppercase">{t("badge")}</p>
                     <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl xl:text-8xl font-bold tracking-tighter text-neutral-900 dark:text-white drop-shadow-sm">
-                        {t("title")} <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-pink-500 to-blue-500 animate-gradient-x">{t("subtitle")}</span>
+                        {t("title")} <span className="brand-gradient animate-gradient-x">{t("subtitle")}</span>
                     </h2>
                 </div>
 

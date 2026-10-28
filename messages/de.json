@@ -43,7 +43,10 @@
         "challenges": "Herausforderungen & Lösungen",
         "visitSite": "Website besuchen",
         "code": "Code",
-        "nextProject": "Nächstes Projekt"
+        "nextProject": "Nächstes Projekt",
+        "repository": "Repository",
+        "privateRepository": "Privates Repository",
+        "requestDemo": "Demo anfragen"
     },
     "Contact": {
         "title": "Lassen Sie uns zusammenarbeiten",
@@ -103,34 +106,170 @@
                 "Automatisiertes Bewertungssystem mit 28 Quizzen"
             ]
         },
-        "ai-recipe-generator": {
-            "description": "KI-gestützte Plattform zur Rezeptgenerierung mit personalisierter Mahlzeitenplanung",
-            "longDescription": "Eine umfassende KI-gestützte Rezeptgenerierungs-Plattform, die personalisierte Mahlzeitenpläne basierend auf Ernährungspräferenzen, verfügbaren Zutaten und Ernährungszielen erstellt. Zu den Funktionen gehören die Rezeptgenerierung in Echtzeit, Vorschläge für den Ersatz von Zutaten und Kalender für die Mahlzeitplanung.",
-            "role": "Full Stack Entwickler",
+        "inDevelopment": "In Entwicklung",
+        "corked": {
+            "description": "Eine App für iOS und Android mit Rezepten, Weinscans, passenden Empfehlungen und persönlichem Weinkeller. In Entwicklung.",
+            "longDescription": "Corked ist eine laufende Flutter-Entwicklung für iOS und Android. Die App verbindet KI-gestützte Rezepte, das Scannen von Weinetiketten, passende Speise- und Weinempfehlungen, Einkaufslisten und die Verwaltung eines persönlichen Weinkellers. Supabase übernimmt Authentifizierung, Speicherung und Datenhaltung; Riverpod verwaltet den App-Zustand. Die Vorschauen zeigen die echte Android-App in voller Auflösung bei normaler Anzeige- und Schriftgröße.",
+            "role": "Mobile- und Backend-Entwickler",
             "challenges": [
-                "Implementierung von effizientem KI-Prompt-Engineering für konsistente Rezeptqualität",
-                "Entwurf eines skalierbaren Datenbankschemas für die Rezeptspeicherung und Benutzerpräferenzen",
-                "Optimierung der API-Kosten bei gleichzeitiger Beibehaltung schneller Antwortzeiten"
+                "Kameragestützte Wein- und Menüscans mit mobiler Navigation verbinden",
+                "Authentifizierung und App-Zustand auf iOS und Android koordinieren",
+                "Rezepte, Empfehlungen und Weinkeller in einer mobilen Oberfläche zusammenführen"
             ],
             "outcomes": [
-                "Über 10.000 einzigartige Rezepte für Benutzer generiert",
-                "95% Benutzerzufriedenheit erreicht",
-                "Durchschnittliche Zeit für die Mahlzeitenplanung um 60% reduziert"
+                "Plattformübergreifende App in aktiver Entwicklung aufgebaut",
+                "Abläufe für Weinscans, Rezepte und Weinkeller implementiert",
+                "Echte Android-Emulatoraufnahmen als Projektvorschau dokumentiert"
             ]
         },
-        "mining-dashboard": {
-            "description": "Industrielles IoT-Dashboard für die Überwachung von Bergbauausrüstung in Echtzeit",
-            "longDescription": "Ein industrielles IoT-Dashboard zur Echtzeit-Überwachung von Bergbauausrüstung und -abläufen. Bietet kritische Einblicke in den Gerätezustand, Produktionskennzahlen, Sicherheitswarnungen und Empfehlungen für die vorausschauende Wartung.",
-            "role": "Full Stack Entwickler",
+        "liemarie": {
+            "description": "Ein bildorientiertes Fotografieportfolio mit Reportagen, persönlichen Projekten, Porträts und eigener Inhaltsverwaltung.",
+            "longDescription": "Ein Fotografieportfolio mit großformatigen Bildern und redaktionellen Galerien. Die Website präsentiert Reportagen, persönliche Projekte und Porträts auf eigenen Projektseiten. Eine individuelle Administration unterstützt Bildverwaltung, Reihenfolge und Veröffentlichung. Das bestätigte Projekt ist die unter lisa-blue.vercel.app veröffentlichte Website liemarie mit Next.js, React und Supabase. Die Vorschauen stammen direkt von der laufenden Website.",
+            "role": "Full-Stack-Entwickler",
             "challenges": [
-                "Verarbeitung von Hochfrequenz-Sensordaten von über 100 Geräten",
-                "Sicherstellung der Systemzuverlässigkeit in rauen Industrieumgebungen",
-                "Erstellung handlungsrelevanter Warnungen aus komplexen Datenmustern"
+                "Fotografie auf Desktop und Mobilgeräten in den Mittelpunkt stellen",
+                "Unterschiedliche redaktionelle Galerien und Projektformate unterstützen",
+                "Bildreihenfolge und Inhaltsbearbeitung in einer eigenen Administration ermöglichen"
             ],
             "outcomes": [
-                "Ausfallzeiten der Ausrüstung um 35 % reduziert",
-                "Reaktionszeit bei Sicherheitsvorfällen um 50 % verbessert",
-                "Jährliche Einsparung von 2 Mio. USD an Wartungskosten"
+                "Live-Portfolio für Reportagen, persönliche Projekte und Porträts entwickelt",
+                "Redaktionelle Projektseiten und eigene Inhaltsverwaltung umgesetzt",
+                "Funktionierende Vorschau auf Vercel veröffentlicht"
+            ]
+        },
+        "payload-ai-assistant": {
+            "description": "Ein Chat-Assistent in Payload für Datensatzsuche, vorbereitete Änderungen an Collections und KPI-Berichte.",
+            "longDescription": "Ein direkt in die Administration von Payload CMS integrierter KI-Assistent. Er erkennt freigegebene Collections, sucht Datensätze und bereitet Erstellungs- oder Änderungsvorschläge vor, die vor dem Speichern geprüft werden. Derselbe Chat erstellt KPI-Berichte aus deterministischen Ereignis- und Anmeldestatistiken mit Vergleichszeiträumen. Die Oberfläche berücksichtigt die aktuelle Collection oder den Datensatz und zeigt strukturierte Ergebnisse, Bestätigungskarten und gespeicherte Berichte.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Collection-Schemas unter Berücksichtigung sichtbarer Felder und Benutzerrechte erkennen",
+                "Vorgeschlagene Änderungen von bestätigten Schreibvorgängen trennen",
+                "KPI-Werte deterministisch berechnen und Anfragen durch KI interpretieren"
+            ],
+            "outcomes": [
+                "Datensatzsuche und Erstellungs- oder Änderungsvorschläge in Payload eingebettet",
+                "Explizite Prüfung und Bestätigung vor Änderungen an Collections implementiert",
+                "KPI-Berichte mit Periodenvergleichen und strukturierten Berichtseinträgen ergänzt"
+            ]
+        },
+        "prototype": "Prototyp",
+        "earlyAccess": "Pilotphase",
+        "staging": "Staging",
+        "arbeit-plus-crm": {
+            "description": "Ein individuelles CRM für Organisationen, Personen, Events, E-Mail-Kommunikation und Rechnungen.",
+            "longDescription": "Ein selbst gehostetes CRM für die Abläufe von arbeit plus. Individuelle Payload-Oberflächen verbinden Organisationen, Personen, Tags und Events mit Suche und kombinierten Filtern. Ein E-Mail-Editor ergänzt Empfängerauswahl, Anhänge, Bestätigung und Verlauf. PDF-Rechnungen und Datenbankmigrationen sind ebenfalls im Projekt umgesetzt.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Organisationen, Personen und Events mit sinnvoller Suche verbinden",
+                "Empfängerauswahl, E-Mail-Prüfung und Kommunikationsverlauf koordinieren"
+            ],
+            "outcomes": [
+                "Individuelle CRM-Verwaltung für Kontakte, Organisationen und Events entwickelt",
+                "E-Mail-Editor, Rechnungserstellung und Migrationsabläufe implementiert"
+            ]
+        },
+        "uppilot": {
+            "description": "Ein Arbeitsbereich für den Monatsabschluss mit Mandantenunterlagen, Anfragen und Prüfung.",
+            "longDescription": "UpPilot verbindet Steuerkanzleien und Mandanten im Monatsabschluss. Die Anwendung umfasst Mandantenbereiche, Dokumenten-Uploads, wiederverwendbare Vorlagen, Aufgaben- und Prüfstatus sowie Kanzlei- und Teamverwaltung. Der aktuelle Pilot enthält außerdem Abonnements und Mitarbeiterkontingente mit externer Abrechnung im Testmodus.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Zugriffe von Kanzlei, Mitarbeitenden und Mandanten sauber trennen",
+                "Wiederverwendbare Abschlussabläufe und Abonnementgrenzen verbinden"
+            ],
+            "outcomes": [
+                "Mandantenbereiche für Dokumente und Monatsabschlüsse entwickelt",
+                "Teamverwaltung und Abonnementabläufe im Testmodus implementiert"
+            ]
+        },
+        "besho-tattoo": {
+            "description": "Künstlerportfolio und Buchungswebsite mit Tattoo-Galerien, Verfügbarkeit und Studioverwaltung.",
+            "longDescription": "Eine Website für Besho Tattoo mit visuellem Portfolio, Terminbuchung und Studioverwaltung. Besucher können Tattoos, Designs, Kunst und Events entdecken und verfügbare Termine auswählen. Das eigene Dashboard verwaltet Termine, Verfügbarkeit, Kunden, Galerien, Produkte und Website-Inhalte.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Visuelle Künstleridentität mit einer klaren Terminbuchung verbinden",
+                "Portfolio, Verfügbarkeit und Studioabläufe gemeinsam verwalten"
+            ],
+            "outcomes": [
+                "Tattoo-, Design- und Kunstgalerien mit Buchungsoberfläche entwickelt",
+                "Studio-Dashboard für Termine, Kunden und Inhalte umgesetzt"
+            ]
+        },
+        "lenus-pharma": {
+            "description": "Ein Touchscreen-Quiz für Messen mit Teilnehmerregistrierung, Ergebnissen und Marketinganbindung.",
+            "longDescription": "Eine Quiz-Anwendung im Markenauftritt von Lenus Pharma für Veranstaltungen. Die Oberfläche führt von der Begrüßung über Registrierung und Fragen zum Ergebnis. Supabase speichert Inhalte und Sitzungen; eine Administration unterstützt Ergebnisse und Exporte. Die Marketinganbindung berücksichtigt Einwilligungen und Omnisend-Zielgruppen.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Einfache Touch-Bedienung für eine belebte Messeumgebung gestalten",
+                "Registrierung, Quiz-Sitzungen, Ergebnisse und Marketingeinwilligung verbinden"
+            ],
+            "outcomes": [
+                "Begrüßungs-, Registrierungs-, Quiz- und Ergebnisoberflächen entwickelt",
+                "Quiz-Verwaltung und Marketingintegration implementiert"
+            ]
+        },
+        "mia-cms": {
+            "description": "Eine redaktionelle Website mit Tierkatalog, Payload CMS und geführter Anfrage.",
+            "longDescription": "Eine deutschsprachige Website für tiergestützte Begegnungen. Payload verwaltet Seiten, Tierkategorien, Profile, Bilder und Anfrageoptionen. Besucher können den Katalog erkunden und eine unverbindliche Anfrage vorbereiten. Das Backend speichert Einsendungen und verarbeitet Benachrichtigungen über eine Queue. Die Vorschau verwendet gekennzeichnete Demoinhalte.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Redaktionelle Gestaltung mit strukturierten Tierprofilen verbinden",
+                "Anfragespeicherung und Benachrichtigungsjobs zuverlässig koordinieren"
+            ],
+            "outcomes": [
+                "Bearbeitbare Website, Tierkatalog und geführte Anfrage entwickelt",
+                "Validierung und dauerhafte Benachrichtigungsjobs implementiert"
+            ]
+        },
+        "payload-ai-platform": {
+            "description": "Die gehostete Workspace- und Serviceplattform für Payload AI mit API-Schlüsseln, Guthaben und Abrechnung.",
+            "longDescription": "Eine eigenständige Steuerungsplattform für Payload AI Assistant. Sie verbindet Produktwebsite und Dokumentation mit authentifizierten Workspaces, API-Schlüsseln, einem gehosteten KI-Gateway und Nutzungsabrechnung. Guthabenreservierungen und ein Buchungsjournal koordinieren den Verbrauch; Lemon-Squeezy-Webhooks synchronisieren Abonnements und Guthabenpakete im Testmodus.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Workspace-Rechte, serverseitige API-Schlüssel und KI-Verbrauch verbinden",
+                "Guthabenreservierungen mit Modellantworten und Abrechnungswebhooks koordinieren"
+            ],
+            "outcomes": [
+                "Produktwebsite und authentifizierte Workspace-Verwaltung entwickelt",
+                "Gateway-Verbrauchserfassung und Abrechnungssynchronisierung im Testmodus umgesetzt"
+            ]
+        },
+        "bigboss": {
+            "description": "Ein Agentur-Arbeitsbereich für Kunden, Projekte, CRM-Konfiguration und Betriebshistorie.",
+            "longDescription": "BigBoss ist ein interner Agenturplattform-Prototyp mit Next.js und Payload. Der projektorientierte Arbeitsbereich bündelt Kunden, Projekte, Anwendungskonfiguration, Vorlagen, Benutzer, Dokumente und Prüfprotokolle. Die erste Phase konzentriert sich auf Konfiguration und Verwaltung; die automatische Bereitstellung produktiver CRM-Infrastruktur gehört nicht dazu.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Kunden- und Projektkonfiguration in einem Agentur-Arbeitsbereich strukturieren",
+                "Konfigurationsvorlagen von tatsächlicher Infrastruktur-Bereitstellung trennen"
+            ],
+            "outcomes": [
+                "Abläufe für Kunden, Projekte und Anwendungskonfiguration entwickelt",
+                "Authentifiziertes Agenturportal und Payload-Verwaltung implementiert"
+            ]
+        },
+        "thoughts": {
+            "description": "Ein Tagebuch-PWA-Prototyp mit Schreibbereich, Kalender, Spracheingabe und clientseitiger Verschlüsselung.",
+            "longDescription": "Thoughts ist ein persönlicher Tagebuch-Prototyp mit Eintragsverwaltung, Schreibbereich, Kalender und Kontoeinstellungen. Der Quellcode umfasst Browser-Spracherkennung und Tagebuchdienste mit AES-GCM-Verschlüsselung vor der Speicherung. Die Vorschau zeigt die tatsächliche Anmeldung; ein authentifizierter Live-Tagebuchbetrieb wurde hier nicht verifiziert.",
+            "role": "Full-Stack-Entwickler",
+            "challenges": [
+                "Schreibbereich, Eintragshistorie und Kalendernavigation koordinieren",
+                "Browser-Eingaben mit verschlüsselter Tagebuchspeicherung verbinden"
+            ],
+            "outcomes": [
+                "Tagebuch-, Kalender- und Kontooberflächen entwickelt",
+                "Verschlüsselungsfunktionen und Tagebuchdienst-Anbindung implementiert"
+            ]
+        },
+        "homelab-platform": {
+            "description": "Eine SvelteKit-Oberfläche für selbst gehosteten KI-Chat, Dateien, Modelle, Container und Dienststatus.",
+            "longDescription": "Eine eigene Plattformoberfläche für Open WebUI, Ollama, Nextcloud, PostgreSQL, Redis und Portainer. SvelteKit bietet gemeinsame Navigation, eingebettete oder externe Dienste, eine Modellansicht und eine Statusseite. Docker-Compose-Konfigurationen beschreiben die unterstützende Infrastruktur.",
+            "role": "Full-Stack- und Infrastrukturentwickler",
+            "challenges": [
+                "Einheitliche Navigation für unabhängig gehostete Werkzeuge bereitstellen",
+                "Native Ansichten mit eingebetteten und externen Anwendungen verbinden"
+            ],
+            "outcomes": [
+                "Gemeinsamen SvelteKit-Arbeitsbereich und Dienststatus entwickelt",
+                "KI-, Speicher-, Datenbank- und Containerdienste mit Compose organisiert"
             ]
         }
     },

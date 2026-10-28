@@ -89,7 +89,7 @@ export function LanguageSwitcher() {
                                             {locale === lang.code && (
                                                 <motion.span
                                                     layoutId="active-indicator"
-                                                    className="w-1 h-1 rounded-full bg-purple-500 absolute right-3"
+                                                    className="w-1 h-1 rounded-full bg-brand absolute right-3"
                                                 />
                                             )}
                                         </div>

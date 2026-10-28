@@ -22,7 +22,7 @@ import {
     SiAdobe
 } from "react-icons/si";
 import { FaFilePdf } from "react-icons/fa";
-import { LucideIcon, Cpu } from "lucide-react";
+import { Cpu } from "lucide-react";
 
 interface IconConfig {
     icon: React.ComponentType<{ className?: string; style?: React.CSSProperties }>;

@@ -1,15 +1,13 @@
 import { notFound } from "next/navigation";
-import { getProjectBySlug, projects } from "@/data/projects";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { ArrowLeft, ExternalLink, Github } from "lucide-react";
+import { getProjectBySlug, projects, PROJECT_STATUS_LABELS } from "@/data/projects";
+import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import Image from "next/image";
 import * as motion from "framer-motion/client";
 import { ProjectImage3D } from "@/components/ui/project-image-3d";
 import { ProjectCarousel } from "@/components/ui/project-carousel";
 import { ProjectNavigation } from "@/components/project-navigation";
 import { TechIcon } from "@/components/ui/tech-icon";
+import { ProjectLinks } from "@/components/project-links";
 import { getTranslations } from "next-intl/server";
 
 export async function generateStaticParams() {
@@ -87,6 +85,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                     <span className="px-3 py-1 rounded-full border border-neutral-200 dark:border-neutral-800 text-xs font-mono uppercase tracking-wider">
                                         {project.year}
                                     </span>
+                                    {project.status && <span className="px-3 py-1 rounded-full bg-secondary text-xs font-mono uppercase tracking-wider">{tProj(PROJECT_STATUS_LABELS[project.status])}</span>}
                                     <span className="px-3 py-1 rounded-full border border-neutral-200 dark:border-neutral-800 text-xs font-mono uppercase tracking-wider">
                                         {localizedProject.role}
                                     </span>
@@ -109,6 +108,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                 >
                                     {localizedProject.description}
                                 </motion.p>
+                                <ProjectLinks project={project} />
                             </div>
 
 
@@ -120,7 +120,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                         {/* Carousel or 3D Image Container */}
                         <div className="w-full">
                             {project.gallery && project.gallery.length > 0 ? (
-                                <ProjectCarousel images={project.gallery} alt={project.title} />
+                                <ProjectCarousel images={project.gallery} alt={project.title} layout={project.imageLayout} />
                             ) : (
                                 <ProjectImage3D src={project.image} alt={project.title} />
                             )}
@@ -214,29 +214,6 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <ProjectNavigation nextProject={nextProject} />
             </div>
 
-
-            {/* Floating Action Island */}
-            <motion.div
-                initial={{ opacity: 0, y: 50 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 1, duration: 0.5, type: "spring" }}
-                className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 p-2 rounded-full bg-white/10 dark:bg-neutral-900/10 backdrop-blur-2xl border border-white/20 dark:border-white/10 shadow-2xl"
-            >
-                {project.demo && (
-                    <Button asChild size="lg" className="rounded-full bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 hover:opacity-90 transition-opacity">
-                        <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                            {t("visitSite")} <ExternalLink className="ml-2 w-4 h-4" />
-                        </a>
-                    </Button>
-                )}
-                {project.github && (
-                    <Button asChild variant="ghost" size="lg" className="rounded-full hover:bg-white/10 dark:hover:bg-neutral-900/20">
-                        <a href={project.github} target="_blank" rel="noopener noreferrer">
-                            <Github className="mr-2 w-4 h-4" /> {t("code")}
-                        </a>
-                    </Button>
-                )}
-            </motion.div>
 
         </main>
     );

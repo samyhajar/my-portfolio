@@ -43,7 +43,10 @@
         "challenges": "Challenges & Solutions",
         "visitSite": "Visit Site",
         "code": "Code",
-        "nextProject": "Next Project"
+        "nextProject": "Next Project",
+        "repository": "Repository",
+        "privateRepository": "Private repository",
+        "requestDemo": "Request a demo"
     },
     "Contact": {
         "title": "Let's Work Together",
@@ -103,34 +106,170 @@
                 "Automated assessment system with 28 Quizzes"
             ]
         },
-        "ai-recipe-generator": {
-            "description": "AI-powered recipe generation platform with personalized meal planning",
-            "longDescription": "A comprehensive AI-powered recipe generation platform that creates personalized meal plans based on dietary preferences, available ingredients, and nutritional goals. Features include real-time recipe generation, ingredient substitution suggestions, and meal planning calendars.",
-            "role": "Full Stack Developer",
+        "inDevelopment": "In development",
+        "corked": {
+            "description": "An iOS and Android app for recipes, wine scanning, pairings, and a personal cellar. Currently in development.",
+            "longDescription": "Corked is an ongoing Flutter application for iOS and Android, bringing recipe generation, wine-label scanning, food and wine pairings, grocery lists, and cellar management into one mobile experience. The app uses Supabase for authentication, storage, and data, with Riverpod for state management. The previews are full-resolution captures of the actual Android app at its normal display and font scale.",
+            "role": "Mobile & Backend Developer",
             "challenges": [
-                "Implementing efficient AI prompt engineering for consistent recipe quality",
-                "Designing a scalable database schema for recipe storage and user preferences",
-                "Optimizing API costs while maintaining fast response times"
+                "Coordinating camera-based wine and menu scanning with mobile navigation",
+                "Sharing authentication and app state across the iOS and Android experiences",
+                "Combining recipe, pairing, and cellar workflows in a single mobile interface"
             ],
             "outcomes": [
-                "Generated over 10,000 unique recipes for users",
-                "Achieved 95% user satisfaction rate",
-                "Reduced average meal planning time by 60%"
+                "Built a cross-platform application that is actively in development",
+                "Implemented wine-label scanning, recipe, and cellar workflows",
+                "Captured the actual Android emulator interface for portfolio previews"
             ]
         },
-        "mining-dashboard": {
-            "description": "Industrial IoT dashboard for real-time mining equipment monitoring",
-            "longDescription": "An industrial-grade IoT dashboard for monitoring mining equipment and operations in real-time. Provides critical insights into equipment health, production metrics, safety alerts, and predictive maintenance recommendations.",
+        "liemarie": {
+            "description": "An image-led photography portfolio with reportages, personal projects, portraits, and a custom editorial CMS.",
+            "longDescription": "A photography portfolio built around full-screen imagery and editorial galleries. The site presents reportages, personal projects, and portraits, with dedicated project pages and content management for images, ordering, and publication. The verified project is the liemarie site deployed at lisa-blue.vercel.app, built with Next.js, React, and Supabase. Its previews are direct captures of the running website.",
             "role": "Full Stack Developer",
             "challenges": [
-                "Processing high-frequency sensor data from 100+ devices",
-                "Ensuring system reliability in harsh industrial environments",
-                "Creating actionable alerts from complex data patterns"
+                "Making photography the focus across desktop and mobile layouts",
+                "Supporting varied editorial galleries and project presentation formats",
+                "Providing image ordering and content editing in a custom administration interface"
             ],
             "outcomes": [
-                "Reduced equipment downtime by 35%",
-                "Improved safety incident response time by 50%",
-                "Saved $2M annually in maintenance costs"
+                "Built a live portfolio for reportages, personal projects, and portraits",
+                "Implemented editorial project pages and custom content management",
+                "Published a working preview on Vercel"
+            ]
+        },
+        "payload-ai-assistant": {
+            "description": "An embedded Payload chat assistant for finding records, preparing collection changes, and generating KPI reports.",
+            "longDescription": "An AI assistant embedded in Payload CMS administration. It discovers enabled collections, searches records, and prepares create or update proposals that the user reviews before saving. The same chat generates KPI reports from deterministic event and registration calculations, including comparison periods. Its interface stays aware of the current collection or record and presents structured results, confirmation cards, and saved reports.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Discovering collection schemas while respecting field visibility and user permissions",
+                "Separating proposed collection changes from confirmed writes",
+                "Keeping KPI calculations deterministic while using AI to interpret requests"
+            ],
+            "outcomes": [
+                "Embedded record search and create/update proposals in the Payload admin",
+                "Implemented explicit review and confirmation before collection mutations",
+                "Added KPI reports with period comparisons and structured report records"
+            ]
+        },
+        "prototype": "Prototype",
+        "earlyAccess": "Early access",
+        "staging": "Staging",
+        "arbeit-plus-crm": {
+            "description": "A custom CRM for organizations, people, events, email communication, and invoicing.",
+            "longDescription": "A self-hosted CRM built around the workflows of arbeit plus. Custom Payload screens connect organizations, people, tags, and events, with searchable records and combined filters. The communication workflow includes a rich-text email composer, recipient selection, attachments, confirmation, and message history. The codebase also includes PDF invoicing and deployment migrations.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Connecting organization, person, and event records with useful search and filters",
+                "Coordinating recipient selection, email review, and communication history"
+            ],
+            "outcomes": [
+                "Built custom CRM administration for contacts, organizations, and events",
+                "Implemented email composition, invoice generation, and migration workflows"
+            ]
+        },
+        "uppilot": {
+            "description": "A monthly-close workspace for accounting teams, client documents, requests, and review.",
+            "longDescription": "UpPilot brings accounting firms and their clients into a shared monthly-close workflow. The application includes client workspaces, document uploads, reusable close templates, task and review states, and firm/team administration. Its current pilot also includes subscription and staff-seat management with provider-hosted billing in test mode.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Separating firm, staff, and client access while keeping document requests connected",
+                "Coordinating reusable monthly-close workflows and subscription limits"
+            ],
+            "outcomes": [
+                "Built client document and monthly-close workspaces",
+                "Implemented team administration and a test-mode subscription lifecycle"
+            ]
+        },
+        "besho-tattoo": {
+            "description": "An artist portfolio and booking website with tattoo galleries, availability, and studio administration.",
+            "longDescription": "A website for Besho Tattoo that combines an image-led artist portfolio with booking and studio management. Visitors can browse tattoos, designs, and art, discover events, and choose available appointment slots. The custom dashboard manages appointments, availability, clients, gallery content, products, and editable site content.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Combining a visual artist identity with a clear appointment journey",
+                "Connecting editable portfolio content, availability, and studio operations"
+            ],
+            "outcomes": [
+                "Built tattoo, design, and art galleries with a booking interface",
+                "Implemented a studio dashboard for appointments, clients, and content"
+            ]
+        },
+        "lenus-pharma": {
+            "description": "A touch-friendly trade-show quiz with participant registration, results, and marketing integration.",
+            "longDescription": "A branded touchscreen quiz application for Lenus Pharma events. The interface guides visitors from a welcome screen through registration and quiz questions to a result screen. Supabase stores quiz content and sessions, an administration area supports results and exports, and the code integrates marketing consent and Omnisend audience workflows.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Designing a straightforward touch interaction for a busy event setting",
+                "Connecting registration, quiz sessions, results, and consent-aware marketing data"
+            ],
+            "outcomes": [
+                "Built the event welcome, registration, quiz, and result interfaces",
+                "Implemented quiz administration and a marketing integration"
+            ]
+        },
+        "mia-cms": {
+            "description": "An editorial website with an animal catalogue, Payload CMS, and a guided inquiry workflow.",
+            "longDescription": "A German-language website for animal-assisted encounters. Payload manages editorial pages, animal categories and profiles, imagery, and inquiry options. Visitors can explore the catalogue and prepare a non-binding inquiry; the backend stores submissions and queues notifications. The current preview uses explicitly labelled demonstration content.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Connecting an editorial visual identity to structured animal profiles",
+                "Keeping inquiry storage and queued notifications reliable and separate"
+            ],
+            "outcomes": [
+                "Built an editable website, animal catalogue, and guided inquiry interface",
+                "Implemented submission validation and durable notification jobs"
+            ]
+        },
+        "payload-ai-platform": {
+            "description": "The hosted workspace and service layer for Payload AI, with API keys, usage credits, and billing.",
+            "longDescription": "A separate control-plane application for the Payload AI Assistant product. It combines the public product website and documentation with authenticated workspace administration, API-key management, a hosted AI gateway, and usage accounting. Credit reservations and ledger entries coordinate provider usage, while Lemon Squeezy webhooks synchronize test-mode subscriptions and credit packs.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Connecting workspace permissions, server-only API keys, and AI usage accounting",
+                "Coordinating credit reservations with provider responses and billing webhooks"
+            ],
+            "outcomes": [
+                "Built the product website and authenticated workspace control plane",
+                "Implemented hosted gateway accounting and test-mode billing synchronization"
+            ]
+        },
+        "bigboss": {
+            "description": "An agency workspace for clients, projects, CRM configuration blueprints, and operational history.",
+            "longDescription": "BigBoss is an internal agency-platform prototype built with Next.js and Payload. Its project-first workspace brings together clients, projects, application configuration, templates, users, documents, and audit history. The first phase focuses on configuration and management; it does not represent automatic provisioning of production CRM infrastructure.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Organizing client and project configuration in a coherent agency workspace",
+                "Separating configuration blueprints from actual infrastructure provisioning"
+            ],
+            "outcomes": [
+                "Built client, project, and application-configuration workflows",
+                "Implemented an authenticated agency portal and Payload support console"
+            ]
+        },
+        "thoughts": {
+            "description": "A personal-journaling prototype with writing, calendar views, voice input, and client-side encryption.",
+            "longDescription": "Thoughts is a personal-journaling PWA prototype with entry management, a writing workspace, calendar navigation, and account settings. The source includes browser speech-recognition support and journal services that use AES-GCM encryption helpers before storage. The portfolio capture shows its actual sign-in interface; a live authenticated journaling service is not presented as verified.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Coordinating writing, entry history, and calendar navigation",
+                "Integrating browser input capabilities with encrypted journal storage"
+            ],
+            "outcomes": [
+                "Built journaling, calendar, and account interfaces",
+                "Implemented encryption utilities and journal-service integration"
+            ]
+        },
+        "homelab-platform": {
+            "description": "A SvelteKit interface for self-hosted AI chat, files, models, containers, and service status.",
+            "longDescription": "A custom platform shell for a self-hosted workspace built around Open WebUI, Ollama, Nextcloud, PostgreSQL, Redis, and Portainer. The SvelteKit interface provides shared navigation, embedded or external service entry points, a model view, and a service-status page. Docker Compose configurations describe the supporting service layout.",
+            "role": "Full Stack & Infrastructure Developer",
+            "challenges": [
+                "Providing consistent navigation across independently hosted tools",
+                "Connecting native service views with embedded and external applications"
+            ],
+            "outcomes": [
+                "Built a shared SvelteKit workspace and service-status interface",
+                "Organized AI, storage, database, and container services with Compose"
             ]
         }
     },

@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { getTranslations } from "next-intl/server";
 
-const resumePath = "/SamyHajar_resume_2025_Deutsch.pdf";
+const resumePath = "/Samy_Hajar_Lebenslauf.pdf";
 
 export default async function ResumePage() {
   const t = await getTranslations("Resume");
@@ -35,6 +35,7 @@ export default async function ResumePage() {
           <object
             data={`${resumePath}#toolbar=0&navpanes=0&scrollbar=1`}
             type="application/pdf"
+            aria-label={t("title")}
             className="h-[78vh] w-full"
           >
             <div className="flex min-h-[50vh] flex-col items-center justify-center gap-4 px-6 py-12 text-center">

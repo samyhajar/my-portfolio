@@ -19,7 +19,7 @@ export function ContactModal({ children }: { children: React.ReactNode }) {
         const theme = resolvedTheme === "dark" ? "dark" : "light";
         const backgroundColor = theme === "dark" ? "171717" : "ffffff";
         const textColor = theme === "dark" ? "ffffff" : "171717";
-        const primaryColor = "a855f7";
+        const primaryColor = "5e7563";
 
         return `https://calendly.com/samy-hajar/30min?hide_event_type_details=1&background_color=${backgroundColor}&text_color=${textColor}&primary_color=${primaryColor}`;
     }, [resolvedTheme]);
@@ -101,9 +101,9 @@ export function ContactModal({ children }: { children: React.ReactNode }) {
                                     {/* Book a call */}
                                     <button
                                         onClick={() => setShowCalendly(true)}
-                                        className="group text-left flex flex-col justify-between p-4 h-32 rounded-2xl bg-neutral-100 dark:bg-neutral-800 border border-transparent hover:border-purple-500/20 dark:hover:border-purple-500/20 hover:bg-white dark:hover:bg-neutral-800/80 hover:shadow-lg transition-all duration-300"
+                                        className="group text-left flex flex-col justify-between p-4 h-32 rounded-2xl bg-neutral-100 dark:bg-neutral-800 border border-transparent hover:border-brand/20 dark:hover:border-brand/20 hover:bg-white dark:hover:bg-neutral-800/80 hover:shadow-lg transition-all duration-300"
                                     >
-                                        <div className="w-10 h-10 rounded-full bg-purple-500/10 dark:bg-purple-500/20 flex items-center justify-center text-purple-600 dark:text-purple-400 group-hover:scale-110 transition-transform duration-300">
+                                        <div className="w-10 h-10 rounded-full bg-brand/10 dark:bg-brand/20 flex items-center justify-center text-brand dark:text-brand group-hover:scale-110 transition-transform duration-300">
                                             <Calendar className="w-5 h-5" />
                                         </div>
                                         <div>
@@ -117,9 +117,9 @@ export function ContactModal({ children }: { children: React.ReactNode }) {
                                         href={`https://mail.google.com/mail/?view=cm&fs=1&to=${email}`}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="group flex flex-col justify-between p-4 h-32 rounded-2xl bg-neutral-100 dark:bg-neutral-800 border border-transparent hover:border-blue-500/20 dark:hover:border-blue-500/20 hover:bg-white dark:hover:bg-neutral-800/80 hover:shadow-lg transition-all duration-300"
+                                        className="group flex flex-col justify-between p-4 h-32 rounded-2xl bg-neutral-100 dark:bg-neutral-800 border border-transparent hover:border-brand/20 dark:hover:border-brand/20 hover:bg-white dark:hover:bg-neutral-800/80 hover:shadow-lg transition-all duration-300"
                                     >
-                                        <div className="w-10 h-10 rounded-full bg-blue-500/10 dark:bg-blue-500/20 flex items-center justify-center text-blue-600 dark:text-blue-400 group-hover:scale-110 transition-transform duration-300">
+                                        <div className="w-10 h-10 rounded-full bg-brand/10 dark:bg-brand/20 flex items-center justify-center text-brand dark:text-brand group-hover:scale-110 transition-transform duration-300">
                                             <Mail className="w-5 h-5" />
                                         </div>
                                         <div>

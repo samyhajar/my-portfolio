@@ -36,7 +36,8 @@ export function Hero() {
 
     const scrollToProjects = (e: React.MouseEvent) => {
         e.preventDefault();
-        lenis?.scrollTo('#projects', { offset: -80 });
+        if (lenis) lenis.scrollTo('#projects', { offset: -100 });
+        else document.getElementById('projects')?.scrollIntoView();
     };
 
     // Helper to get array from translations
@@ -65,7 +66,7 @@ export function Hero() {
                     {/* Right Column - Morphing Sentence */}
                     <motion.div variants={itemVariants} className="flex-1 w-full lg:min-w-0 flex justify-center lg:justify-start overflow-visible">
                         <div className="flex flex-col items-start gap-0 sm:gap-2 pl-4 sm:pl-0">
-                            <span className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-apple text-neutral-500 dark:text-neutral-400 shrink-0 italic -mb-4 sm:-mb-8 lg:-mb-14 -ml-4 sm:-ml-8 lg:-ml-12 drop-shadow-[0_0_15px_rgba(163,163,163,0.3)] dark:drop-shadow-[0_0_15px_rgba(255,255,255,0.1)] transition-all duration-300">
+                            <span className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-apple text-[#5e7563]/55 dark:text-[#d7e2d3]/55 shrink-0 italic -mb-4 sm:-mb-8 lg:-mb-14 -ml-4 sm:-ml-8 lg:-ml-12 transition-colors duration-300">
                                 {t("iBuild")}
                             </span>
                             <div className="h-[50px] sm:h-[60px] md:h-[75px] lg:h-[90px] w-[280px] sm:w-[400px] lg:w-[600px] flex items-center justify-start overflow-visible">
@@ -73,8 +74,8 @@ export function Hero() {
                                     texts={morphingTexts}
                                     morphTime={1}
                                     cooldownTime={2}
-                                    className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-pink-500 to-blue-500 dark:from-purple-400 dark:via-pink-400 dark:to-blue-400 leading-tight"
-                                    textClassName="bg-clip-text text-transparent bg-gradient-to-r from-purple-600 via-pink-500 to-blue-500 dark:from-purple-400 dark:via-pink-400 dark:to-blue-400 text-left leading-tight"
+                                    className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight"
+                                    textClassName="brand-gradient text-left leading-tight"
                                 />
                             </div>
                         </div>

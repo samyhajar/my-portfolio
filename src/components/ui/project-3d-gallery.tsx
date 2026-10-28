@@ -1,8 +1,8 @@
 "use client";
 
-import { useRef, useState, useMemo, Suspense, useEffect } from "react";
+import { useRef, useState, useMemo, Suspense, useSyncExternalStore } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { useTexture, Float, Text, PerspectiveCamera } from "@react-three/drei";
+import { useTexture, Text, PerspectiveCamera } from "@react-three/drei";
 import * as THREE from "three";
 import { Project } from "@/data/projects";
 import { useRouter } from "next/navigation";
@@ -12,7 +12,6 @@ import { useTheme } from "next-themes";
 function ProjectCard3D({
     project,
     position,
-    index,
     isDark,
     cameraZ,
     isLeft,
@@ -20,13 +19,13 @@ function ProjectCard3D({
 }: {
     project: Project;
     position: [number, number, number];
-    index: number;
     isDark: boolean;
     cameraZ: number;
     isLeft: boolean;
     isMobile: boolean;
 }) {
     const meshRef = useRef<THREE.Mesh>(null);
+    const materialRef = useRef<THREE.ShaderMaterial>(null);
     const [hovered, setHovered] = useState(false);
     const router = useRouter();
     const texture = useTexture(project.image);
@@ -53,8 +52,10 @@ function ProjectCard3D({
 
             // Shader animation
             const targetHover = hovered ? 1 : 0;
-            uniforms.uHover.value = THREE.MathUtils.lerp(uniforms.uHover.value, targetHover, 0.1);
-            uniforms.uTime.value = state.clock.elapsedTime;
+            if (materialRef.current) {
+                materialRef.current.uniforms.uHover.value = THREE.MathUtils.lerp(materialRef.current.uniforms.uHover.value, targetHover, 0.1);
+                materialRef.current.uniforms.uTime.value = state.clock.elapsedTime;
+            }
         }
     });
 
@@ -73,6 +74,7 @@ function ProjectCard3D({
             >
                 <planeGeometry args={[8, 4.5]} />
                 <shaderMaterial
+                    ref={materialRef}
                     transparent
                     uniforms={uniforms}
                     vertexShader={`
@@ -150,14 +152,13 @@ function ProjectCard3D({
 const maxTitleSize = 0.4;
 
 function Scene({ projects, isDark }: { projects: Project[]; isDark: boolean }) {
-    const scrollRef = useRef(0);
-    const { camera, viewport } = useThree();
+    const { viewport } = useThree();
     const [cameraZ, setCameraZ] = useState(10);
 
     const isMobile = viewport.width < 10; // Threshold for mobile layout in 3D units
 
     // Handle scroll to move camera along Z-axis
-    useFrame(() => {
+    useFrame(({ camera }) => {
         const scrollY = window.scrollY;
 
         if (isMobile) {
@@ -214,7 +215,6 @@ function Scene({ projects, isDark }: { projects: Project[]; isDark: boolean }) {
                     <ProjectCard3D
                         key={project.slug}
                         project={project}
-                        index={i}
                         isDark={isDark}
                         cameraZ={cameraZ}
                         isLeft={isLeft}
@@ -233,13 +233,13 @@ function Scene({ projects, isDark }: { projects: Project[]; isDark: boolean }) {
     );
 }
 
+const subscribeToHydration = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
+
 export function Project3DGallery({ projects }: { projects: Project[] }) {
     const { resolvedTheme } = useTheme();
-    const [mounted, setMounted] = useState(false);
-
-    useEffect(() => {
-        setMounted(true);
-    }, []);
+    const mounted = useSyncExternalStore(subscribeToHydration, clientSnapshot, serverSnapshot);
 
     if (!mounted) return (
         <div className="fixed inset-0 z-0 bg-white dark:bg-neutral-950 flex items-center justify-center">

@@ -5,9 +5,9 @@ import { Project } from "@/data/projects";
 import { ContactModal } from "@/components/ui/contact-modal";
 import { Button } from "@/components/ui/button";
 import { useLocale, useTranslations } from "next-intl";
+import { FeaturedProjects } from "@/components/sections/featured-projects";
 
 const HeroDynamic = dynamic(() => import("@/components/sections/hero").then(mod => mod.Hero), { ssr: true });
-const FeaturedProjectsDynamic = dynamic(() => import("@/components/sections/featured-projects").then(mod => mod.FeaturedProjects), { ssr: false });
 const TechGlobeDynamic = dynamic(() => import("@/components/ui/tech-globe").then(mod => mod.TechGlobe), { ssr: false });
 
 export function HomeClient({ featuredProjects }: { featuredProjects: Project[] }) {
@@ -23,7 +23,7 @@ export function HomeClient({ featuredProjects }: { featuredProjects: Project[] }
             </section>
 
             {/* Featured Projects Section */}
-            <FeaturedProjectsDynamic projects={featuredProjects} />
+            <FeaturedProjects projects={featuredProjects} />
 
             {/* Skills Section - 3D Globe */}
             <TechGlobeDynamic />

@@ -1,0 +1,933 @@
+﻿{
+  "framework": {
+    "name": "Next.js",
+    "slug": "nextjs"
+  },
+  "basePath": "C:\\Users\\samyh\\Projects\\my-portfolio",
+  "fileCount": 127,
+  "totalSize": 9726419,
+  "ignoredCount": 16,
+  "ignored": [
+    ".env.local",
+    ".git",
+    ".gitignore",
+    ".next",
+    ".vercel",
+    "artifacts\\after",
+    "artifacts\\before",
+    "artifacts\\deployment-source-check.json",
+    "artifacts\\discovery",
+    "artifacts\\reference",
+    "artifacts\\resume-review",
+    "docs\\portfolio-redesign.md",
+    "docs\\project-discovery.md",
+    "node_modules",
+    "scripts\\verify-portfolio.mjs",
+    "tsconfig.tsbuildinfo"
+  ],
+  "directories": [
+    {
+      "path": "public",
+      "fileCount": 50,
+      "size": 8723659
+    },
+    {
+      "path": "package-lock.json",
+      "fileCount": 1,
+      "size": 614736
+    },
+    {
+      "path": "src",
+      "fileCount": 60,
+      "size": 284637
+    },
+    {
+      "path": "messages",
+      "fileCount": 4,
+      "size": 96423
+    },
+    {
+      "path": "README.md",
+      "fileCount": 1,
+      "size": 3073
+    },
+    {
+      "path": "package.json",
+      "fileCount": 1,
+      "size": 1294
+    },
+    {
+      "path": "tsconfig.json",
+      "fileCount": 1,
+      "size": 704
+    },
+    {
+      "path": "components.json",
+      "fileCount": 1,
+      "size": 490
+    },
+    {
+      "path": "eslint.config.mjs",
+      "fileCount": 1,
+      "size": 483
+    },
+    {
+      "path": "next.config.ts",
+      "fileCount": 1,
+      "size": 478
+    },
+    {
+      "path": "next-env.d.ts",
+      "fileCount": 1,
+      "size": 295
+    },
+    {
+      "path": "postcss.config.mjs",
+      "fileCount": 1,
+      "size": 101
+    },
+    {
+      "path": ".vercelignore",
+      "fileCount": 1,
+      "size": 46
+    },
+    {
+      "path": "artifacts",
+      "fileCount": 1,
+      "size": 0
+    },
+    {
+      "path": "docs",
+      "fileCount": 1,
+      "size": 0
+    },
+    {
+      "path": "scripts",
+      "fileCount": 1,
+      "size": 0
+    }
+  ],
+  "largestFiles": [
+    {
+      "path": "public/projects/liemarie-home.png",
+      "size": 1145955,
+      "mode": 33206,
+      "sha": "38c62b123a69ea04632b01b18ff9c0b443eaef96"
+    },
+    {
+      "path": "public/projects/werkzeugkiste-admin.png",
+      "size": 678322,
+      "mode": 33206,
+      "sha": "f03aa67c4069cce7e201ae62cbec7863da0ef8cc"
+    },
+    {
+      "path": "public/projects/mia-home.png",
+      "size": 634769,
+      "mode": 33206,
+      "sha": "a18da1304e1d47f57e3a18a82077105fbd7f7058"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 614736,
+      "mode": 33206,
+      "sha": "31817bcc5f116b37a1eb48492e53f889340c3891"
+    },
+    {
+      "path": "public/projects/besho-tattoo.png",
+      "size": 536250,
+      "mode": 33206,
+      "sha": "fb911a136615f429dc46bcfdc5f16e476a2fef2b"
+    },
+    {
+      "path": "public/projects/besho-portfolio.png",
+      "size": 384142,
+      "mode": 33206,
+      "sha": "91ea8dc82e010fb7e4bbe802905b7a134c076d7c"
+    },
+    {
+      "path": "public/projects/corked-chefs-table.png",
+      "size": 358054,
+      "mode": 33206,
+      "sha": "048ccb403e2e62a54f60ad2b682fb9c37d03ae6e"
+    },
+    {
+      "path": "public/projects/ortho-schuh-mobile-1.png",
+      "size": 326620,
+      "mode": 33206,
+      "sha": "1050fee8d5520cf1e6ef93884cab29b4cb87a063"
+    },
+    {
+      "path": "public/projects/osfs-hero.png",
+      "size": 305171,
+      "mode": 33206,
+      "sha": "917297410ef135d6433315fefe692552f66f2275"
+    },
+    {
+      "path": "public/projects/ortho-schuh-hero.png",
+      "size": 303356,
+      "mode": 33206,
+      "sha": "cc65760f8398b756fcad31c64f27897aa0a7319d"
+    }
+  ],
+  "files": [
+    {
+      "path": ".vercelignore",
+      "size": 46,
+      "mode": 33206,
+      "sha": "968ecb52527dd2d4d92f37e4d2c1b0bcae0a03f4"
+    },
+    {
+      "path": "artifacts",
+      "size": 0,
+      "mode": 16822
+    },
+    {
+      "path": "components.json",
+      "size": 490,
+      "mode": 33206,
+      "sha": "b1fd2364f670af84e655600645859402c9e15864"
+    },
+    {
+      "path": "docs",
+      "size": 0,
+      "mode": 16822
+    },
+    {
+      "path": "eslint.config.mjs",
+      "size": 483,
+      "mode": 33206,
+      "sha": "7b3b62d43ebb71550e9aad41f196d9c16bcbf52c"
+    },
+    {
+      "path": "messages/de.json",
+      "size": 24510,
+      "mode": 33206,
+      "sha": "616c0fe3bb18e8b2ff184a796d7ecc6dea66b3a2"
+    },
+    {
+      "path": "messages/en.json",
+      "size": 23555,
+      "mode": 33206,
+      "sha": "73a6eb9fcf519f5406a009b8b5f636149fcacba4"
+    },
+    {
+      "path": "messages/es.json",
+      "size": 23743,
+      "mode": 33206,
+      "sha": "a0949211bce19d653261061c43483aa275263b28"
+    },
+    {
+      "path": "messages/fr.json",
+      "size": 24615,
+      "mode": 33206,
+      "sha": "48e20a9da5925b961dc9772a108b3949472307d3"
+    },
+    {
+      "path": "next-env.d.ts",
+      "size": 295,
+      "mode": 33206,
+      "sha": "d3fc80b7fae627e01dce199d12132aa4fc32d773"
+    },
+    {
+      "path": "next.config.ts",
+      "size": 478,
+      "mode": 33206,
+      "sha": "180dccab543e2a8781632ffa6fe1baa03f6d825a"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 614736,
+      "mode": 33206,
+      "sha": "31817bcc5f116b37a1eb48492e53f889340c3891"
+    },
+    {
+      "path": "package.json",
+      "size": 1294,
+      "mode": 33206,
+      "sha": "2ba16b7bdc08bfc4b2bf8711230d91a435c87fe3"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "size": 101,
+      "mode": 33206,
+      "sha": "ccb8b6288e0fe829534eb4c452a48bc27bbcdf01"
+    },
+    {
+      "path": "public/favicon.png",
+      "size": 39376,
+      "mode": 33206,
+      "sha": "c7d15cb60f354edeac1157d7fa50e3229b1c0460"
+    },
+    {
+      "path": "public/file.svg",
+      "size": 391,
+      "mode": 33206,
+      "sha": "fb380eeffe87d50b597383664c02982964d0d28c"
+    },
+    {
+      "path": "public/fonts/HaloHandletter.otf",
+      "size": 27996,
+      "mode": 33206,
+      "sha": "47f150fc68a19672eb7d72f631cb93a4037346b5"
+    },
+    {
+      "path": "public/globe.svg",
+      "size": 1035,
+      "mode": 33206,
+      "sha": "2eba23b01a46733bb8423e6d38ebf5f7e95abec5"
+    },
+    {
+      "path": "public/logo-mark.png",
+      "size": 44500,
+      "mode": 33206,
+      "sha": "c5e9529f5a3571845a9e762cad607916852c97fd"
+    },
+    {
+      "path": "public/next.svg",
+      "size": 1375,
+      "mode": 33206,
+      "sha": "3f3e95622612b989c5bd6a03299a308c6f3c7e6b"
+    },
+    {
+      "path": "public/projects/arbeit-plus-crm.png",
+      "size": 78677,
+      "mode": 33206,
+      "sha": "a9d3e64d665db51e454036a7579f7791bc71f574"
+    },
+    {
+      "path": "public/projects/besho-portfolio.png",
+      "size": 384142,
+      "mode": 33206,
+      "sha": "91ea8dc82e010fb7e4bbe802905b7a134c076d7c"
+    },
+    {
+      "path": "public/projects/besho-tattoo.png",
+      "size": 536250,
+      "mode": 33206,
+      "sha": "fb911a136615f429dc46bcfdc5f16e476a2fef2b"
+    },
+    {
+      "path": "public/projects/bigboss-login.png",
+      "size": 107502,
+      "mode": 33206,
+      "sha": "4d3803dc1f6cd19a20afca0ac87c91e6d6721ad8"
+    },
+    {
+      "path": "public/projects/consent-platform.png",
+      "size": 44453,
+      "mode": 33206,
+      "sha": "703dbd5be06cff3d95dac6e8cda3e68d92e8e626"
+    },
+    {
+      "path": "public/projects/corked-chefs-table.png",
+      "size": 358054,
+      "mode": 33206,
+      "sha": "048ccb403e2e62a54f60ad2b682fb9c37d03ae6e"
+    },
+    {
+      "path": "public/projects/corked-home.png",
+      "size": 106680,
+      "mode": 33206,
+      "sha": "4ea570921417ff678b6e8cebd6808a218650136b"
+    },
+    {
+      "path": "public/projects/corked-metrics.png",
+      "size": 94344,
+      "mode": 33206,
+      "sha": "6777388bf9335d1f1d317b829caa49396cd1f74f"
+    },
+    {
+      "path": "public/projects/foodish-admin.png",
+      "size": 169303,
+      "mode": 33206,
+      "sha": "a68c4e0dee19d2ad040792a9153b67d9568dcba2"
+    },
+    {
+      "path": "public/projects/homelab-settings.png",
+      "size": 43282,
+      "mode": 33206,
+      "sha": "e1449598d304453ba7fab0a0e36d22e26e0ab08f"
+    },
+    {
+      "path": "public/projects/lenus-pharma.png",
+      "size": 185234,
+      "mode": 33206,
+      "sha": "7023b5f0a6b4bac962925c671577195cea20c5b2"
+    },
+    {
+      "path": "public/projects/liemarie-home.png",
+      "size": 1145955,
+      "mode": 33206,
+      "sha": "38c62b123a69ea04632b01b18ff9c0b443eaef96"
+    },
+    {
+      "path": "public/projects/liemarie-project.png",
+      "size": 79753,
+      "mode": 33206,
+      "sha": "6c7e39a4e0300fb4001f2797708e1c1e3b08e02e"
+    },
+    {
+      "path": "public/projects/liemarie-reportages.png",
+      "size": 85699,
+      "mode": 33206,
+      "sha": "fefc29552619531e823a099d083f47c30caa2bb6"
+    },
+    {
+      "path": "public/projects/lms-platform.png",
+      "size": 42740,
+      "mode": 33206,
+      "sha": "bf33032536c4387549a4b06ddd93c8162f09c232"
+    },
+    {
+      "path": "public/projects/lullabee.png",
+      "size": 76871,
+      "mode": 33206,
+      "sha": "1486dc5103fb8210d10b2cbda2e7bc51b81ca928"
+    },
+    {
+      "path": "public/projects/mia-animals.png",
+      "size": 81309,
+      "mode": 33206,
+      "sha": "d7dc47f2a3fd80a436864634a88d7b53fb8299ba"
+    },
+    {
+      "path": "public/projects/mia-home.png",
+      "size": 634769,
+      "mode": 33206,
+      "sha": "a18da1304e1d47f57e3a18a82077105fbd7f7058"
+    },
+    {
+      "path": "public/projects/ortho-schuh-admin.png",
+      "size": 78380,
+      "mode": 33206,
+      "sha": "78d714d0ef83218e47c2c05a8134d6b634de14ba"
+    },
+    {
+      "path": "public/projects/ortho-schuh-hero.png",
+      "size": 303356,
+      "mode": 33206,
+      "sha": "cc65760f8398b756fcad31c64f27897aa0a7319d"
+    },
+    {
+      "path": "public/projects/ortho-schuh-mobile-1.png",
+      "size": 326620,
+      "mode": 33206,
+      "sha": "1050fee8d5520cf1e6ef93884cab29b4cb87a063"
+    },
+    {
+      "path": "public/projects/ortho-schuh-mobile-2.png",
+      "size": 47324,
+      "mode": 33206,
+      "sha": "a69134fb393e8cab2e876e6ac2ed1c39ddb12ceb"
+    },
+    {
+      "path": "public/projects/ortho-schuh.png",
+      "size": 68174,
+      "mode": 33206,
+      "sha": "2049046d19e3dae8ca30ed2e96cf35eec959ef44"
+    },
+    {
+      "path": "public/projects/osfs-documents.png",
+      "size": 110104,
+      "mode": 33206,
+      "sha": "ce76a8d10353f8d5bd1191edea47e9e97d483671"
+    },
+    {
+      "path": "public/projects/osfs-formation.png",
+      "size": 51370,
+      "mode": 33206,
+      "sha": "09b7e54fc7cc1c0c615ff229b99a81d23a9f480d"
+    },
+    {
+      "path": "public/projects/osfs-hero.png",
+      "size": 305171,
+      "mode": 33206,
+      "sha": "917297410ef135d6433315fefe692552f66f2275"
+    },
+    {
+      "path": "public/projects/osfs-tech.png",
+      "size": 63240,
+      "mode": 33206,
+      "sha": "1170ca94f4fd8e0a2cd5d6896b6d0cbd622149ec"
+    },
+    {
+      "path": "public/projects/payload-assistant-proposal.png",
+      "size": 66459,
+      "mode": 33206,
+      "sha": "9877934bb76e958a6159f937702410f9a8caaf21"
+    },
+    {
+      "path": "public/projects/payload-assistant-report.png",
+      "size": 232310,
+      "mode": 33206,
+      "sha": "0ee8053855f753cea2e654e84e1b45f61d4d0326"
+    },
+    {
+      "path": "public/projects/payload-assistant-search.png",
+      "size": 66994,
+      "mode": 33206,
+      "sha": "d985e39d75855182bb72ee10b0accbce94519214"
+    },
+    {
+      "path": "public/projects/payload-platform-reports.png",
+      "size": 97358,
+      "mode": 33206,
+      "sha": "6835dca7a83c6add6fa3aeebbd4727ea3b5bfc61"
+    },
+    {
+      "path": "public/projects/payload-platform.png",
+      "size": 113057,
+      "mode": 33206,
+      "sha": "0698d1161acd5c64629be9ce5ee734ad3d1844c1"
+    },
+    {
+      "path": "public/projects/supabase-dashboard.png",
+      "size": 44058,
+      "mode": 33206,
+      "sha": "dfedbc858b594ba258eb598a2eb1e126d4ae2b31"
+    },
+    {
+      "path": "public/projects/thoughts.png",
+      "size": 26249,
+      "mode": 33206,
+      "sha": "113370fa63be4d0ddb7c449a8e72e7df3ffbc296"
+    },
+    {
+      "path": "public/projects/uppilot.png",
+      "size": 203173,
+      "mode": 33206,
+      "sha": "70ac1949a3bcd3adf54b3900040381c0bb478e6a"
+    },
+    {
+      "path": "public/projects/werkzeugkiste-admin.png",
+      "size": 678322,
+      "mode": 33206,
+      "sha": "f03aa67c4069cce7e201ae62cbec7863da0ef8cc"
+    },
+    {
+      "path": "public/projects/werkzeugkiste-archive.png",
+      "size": 233031,
+      "mode": 33206,
+      "sha": "3efc5f5aa9f83d28c7a2e19d11f6a14411d0fca0"
+    },
+    {
+      "path": "public/projects/werkzeugkiste-correct.png",
+      "size": 299009,
+      "mode": 33206,
+      "sha": "f573100cf660e57dc267ebc55db955e28e0cd31b"
+    },
+    {
+      "path": "public/projects/werkzeugkiste-hero.png",
+      "size": 301876,
+      "mode": 33206,
+      "sha": "5118bbaf23ccc69a67ea263c3a8d86c37dae91ff"
+    },
+    {
+      "path": "public/projects/werkzeugkiste-lesson.png",
+      "size": 186854,
+      "mode": 33206,
+      "sha": "cc5d83578f7109ecc13781a45cbf999176345662"
+    },
+    {
+      "path": "public/projects/werkzeugkiste.png",
+      "size": 301876,
+      "mode": 33206,
+      "sha": "5118bbaf23ccc69a67ea263c3a8d86c37dae91ff"
+    },
+    {
+      "path": "public/Samy_Hajar_Lebenslauf.pdf",
+      "size": 149091,
+      "mode": 33206,
+      "sha": "7272e11c97fe5b62058fa9094fdc5a2a0a245fc1"
+    },
+    {
+      "path": "public/vercel.svg",
+      "size": 128,
+      "mode": 33206,
+      "sha": "cebb8852d58c8886be3e9051a26957f42bb82f1a"
+    },
+    {
+      "path": "public/window.svg",
+      "size": 385,
+      "mode": 33206,
+      "sha": "54c48e0daa6caa317fe1b4c419007fd93e948db9"
+    },
+    {
+      "path": "README.md",
+      "size": 3073,
+      "mode": 33206,
+      "sha": "1ed5aad2d25fac4c589524831cd2f887222a6489"
+    },
+    {
+      "path": "scripts",
+      "size": 0,
+      "mode": 16822
+    },
+    {
+      "path": "src/app/[locale]/globals.css",
+      "size": 5843,
+      "mode": 33206,
+      "sha": "e20618e8082a182399a2e83ed2828ddc15b34531"
+    },
+    {
+      "path": "src/app/[locale]/icon.png",
+      "size": 39376,
+      "mode": 33206,
+      "sha": "c7d15cb60f354edeac1157d7fa50e3229b1c0460"
+    },
+    {
+      "path": "src/app/[locale]/imprint/page.tsx",
+      "size": 835,
+      "mode": 33206,
+      "sha": "75e4a67df366712d8468cd0666b8dd7ad7489d17"
+    },
+    {
+      "path": "src/app/[locale]/layout.tsx",
+      "size": 3929,
+      "mode": 33206,
+      "sha": "c053c8ce4b371e435575ae8f0e40c0a721e8d3b6"
+    },
+    {
+      "path": "src/app/[locale]/page.tsx",
+      "size": 330,
+      "mode": 33206,
+      "sha": "fe7f8c75a9168f1b159773030b4823b303d38b71"
+    },
+    {
+      "path": "src/app/[locale]/privacy/page.tsx",
+      "size": 835,
+      "mode": 33206,
+      "sha": "0ccfeef10122dadb1b29dcd8ea51c0e8be49ff15"
+    },
+    {
+      "path": "src/app/[locale]/projects/[slug]/page.tsx",
+      "size": 12745,
+      "mode": 33206,
+      "sha": "a8e70ff8b827bc9b3d1787f24fb4ea7613860bd6"
+    },
+    {
+      "path": "src/app/[locale]/projects/page.tsx",
+      "size": 1407,
+      "mode": 33206,
+      "sha": "fa476f1d24751b104d76377a111db22a7513bf6a"
+    },
+    {
+      "path": "src/app/[locale]/resume/page.tsx",
+      "size": 2313,
+      "mode": 33206,
+      "sha": "7f05552ab2947b960e86e6565de71e6441b2eefe"
+    },
+    {
+      "path": "src/app/api/pusher/auth/route.ts",
+      "size": 1784,
+      "mode": 33206,
+      "sha": "9fa2572e918814c602d3c8ab7a3a485adf7a976a"
+    },
+    {
+      "path": "src/components/cookie-consent-provider.tsx",
+      "size": 5123,
+      "mode": 33206,
+      "sha": "8fbbd94043619707dcfd79b15b26c20199d4a66a"
+    },
+    {
+      "path": "src/components/cookie-settings-button.tsx",
+      "size": 519,
+      "mode": 33206,
+      "sha": "dd2cd78949dc9aa708b6f8310ccfea7ee6cf82a5"
+    },
+    {
+      "path": "src/components/footer.tsx",
+      "size": 4574,
+      "mode": 33206,
+      "sha": "ebdbca5250c4b78071a98a191f00effd39b93e09"
+    },
+    {
+      "path": "src/components/global-sidebars.tsx",
+      "size": 2631,
+      "mode": 33206,
+      "sha": "2169ecf3d2470b19c888ef4543baaa9ed4ddbf5f"
+    },
+    {
+      "path": "src/components/home-client.tsx",
+      "size": 2439,
+      "mode": 33206,
+      "sha": "56694d8393d7be67d74173dd8a2f416c3963bffa"
+    },
+    {
+      "path": "src/components/language-switcher.tsx",
+      "size": 5126,
+      "mode": 33206,
+      "sha": "104c94c7dd4d94b2dfbcd5b6713df96c8197a38d"
+    },
+    {
+      "path": "src/components/legal-page.tsx",
+      "size": 4259,
+      "mode": 33206,
+      "sha": "f3447e15f7934d86bc2c05b7ab55fd91338508cd"
+    },
+    {
+      "path": "src/components/live-visitor-counter.tsx",
+      "size": 2621,
+      "mode": 33206,
+      "sha": "7ce86cf56014b30da165f22d8703984160814896"
+    },
+    {
+      "path": "src/components/navigation.tsx",
+      "size": 5677,
+      "mode": 33206,
+      "sha": "b6d0d3482b865a996ab0702760c810e2fa1b0c93"
+    },
+    {
+      "path": "src/components/project-links.tsx",
+      "size": 1950,
+      "mode": 33206,
+      "sha": "e4957adcfde5c5b105aba9c00834d3f6028c7072"
+    },
+    {
+      "path": "src/components/project-navigation.tsx",
+      "size": 2594,
+      "mode": 33206,
+      "sha": "24b9f6ae81d54bdfcd4112e9fb50458ce56b3195"
+    },
+    {
+      "path": "src/components/sections/featured-projects.tsx",
+      "size": 1824,
+      "mode": 33206,
+      "sha": "1a5cb38bc26ae81a6c0de7773f56bdc59c7b74ec"
+    },
+    {
+      "path": "src/components/sections/hero.tsx",
+      "size": 6019,
+      "mode": 33206,
+      "sha": "0c7d005f9dd36e78535c2ba2488c50100c90e173"
+    },
+    {
+      "path": "src/components/sections/project-card.tsx",
+      "size": 4101,
+      "mode": 33206,
+      "sha": "8d944e8b9a361295479c759191cbd60c79e69758"
+    },
+    {
+      "path": "src/components/smooth-scroll.tsx",
+      "size": 895,
+      "mode": 33206,
+      "sha": "4dddadd9ffc0fbd37af3fd3fc9d5dab8bd852978"
+    },
+    {
+      "path": "src/components/theme-provider.tsx",
+      "size": 312,
+      "mode": 33206,
+      "sha": "b216abe71e8e3216825088dff46c51a4aa6a4f8d"
+    },
+    {
+      "path": "src/components/theme-toggle.tsx",
+      "size": 2601,
+      "mode": 33206,
+      "sha": "3224ba8df4dff3d39f3eb157527cd18d50445e57"
+    },
+    {
+      "path": "src/components/ui/avatar.tsx",
+      "size": 3025,
+      "mode": 33206,
+      "sha": "aae6e6c84ff4b0c9bb46774dee9f0de951bdc6af"
+    },
+    {
+      "path": "src/components/ui/badge.tsx",
+      "size": 1824,
+      "mode": 33206,
+      "sha": "f51433ba3fc03475b0f9cabf8e6e82bfa60843a5"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "size": 2456,
+      "mode": 33206,
+      "sha": "d488326a2a7746d21caeaa6132057d10361c73b3"
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "size": 2079,
+      "mode": 33206,
+      "sha": "bd38eb93ca17d71c730da09a03c9a945ad740a25"
+    },
+    {
+      "path": "src/components/ui/contact-modal.tsx",
+      "size": 11777,
+      "mode": 33206,
+      "sha": "8cf217dc153cab876f3f2a134e81cb60088efb73"
+    },
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "size": 4461,
+      "mode": 33206,
+      "sha": "57d25a9f7b17fab29d5b89fab7aec078d04fe1ab"
+    },
+    {
+      "path": "src/components/ui/dropdown-menu.tsx",
+      "size": 8675,
+      "mode": 33206,
+      "sha": "716bba8ef3f86123d37169ca7c25ed4aef5360b3"
+    },
+    {
+      "path": "src/components/ui/gooey-text-morphing.tsx",
+      "size": 2238,
+      "mode": 33206,
+      "sha": "ddf179bf6d69a9f86799e650d901554cacbae68b"
+    },
+    {
+      "path": "src/components/ui/hover-reveal-image.tsx",
+      "size": 3775,
+      "mode": 33206,
+      "sha": "1eda05cad5df394ec4e04b1fc2f99e0b3b922909"
+    },
+    {
+      "path": "src/components/ui/project-3d-gallery.tsx",
+      "size": 11380,
+      "mode": 33206,
+      "sha": "67479e239925409477c275a8bbaafe7199ba0ef4"
+    },
+    {
+      "path": "src/components/ui/project-carousel.tsx",
+      "size": 4580,
+      "mode": 33206,
+      "sha": "7a34f7f4fd1a1809e10229493b64c1a19c465a96"
+    },
+    {
+      "path": "src/components/ui/project-gallery.tsx",
+      "size": 455,
+      "mode": 33206,
+      "sha": "08e793b3fada25e43c9683874cbef164f07bdb97"
+    },
+    {
+      "path": "src/components/ui/project-image-3d.tsx",
+      "size": 2854,
+      "mode": 33206,
+      "sha": "19b77b4793f867a915a9d7076ee395b3e7919f90"
+    },
+    {
+      "path": "src/components/ui/separator.tsx",
+      "size": 722,
+      "mode": 33206,
+      "sha": "8e6d3dee0139b6334d584f1e9696915fec0cdd0e"
+    },
+    {
+      "path": "src/components/ui/sheet.tsx",
+      "size": 4331,
+      "mode": 33206,
+      "sha": "d460bf7d1f9e2b7937d928ed2b8bf71a5affabcc"
+    },
+    {
+      "path": "src/components/ui/tech-globe.tsx",
+      "size": 18705,
+      "mode": 33206,
+      "sha": "d1ae8dea59144c6bb1a2634a20503ea0356d824f"
+    },
+    {
+      "path": "src/components/ui/tech-icon.tsx",
+      "size": 2028,
+      "mode": 33206,
+      "sha": "f3f119e3a2455958ba130a91c94a60dfada765ed"
+    },
+    {
+      "path": "src/components/ui/text-morphing.tsx",
+      "size": 1617,
+      "mode": 33206,
+      "sha": "8b0729b74ec3ef41fa2998a77e1481783072b6d0"
+    },
+    {
+      "path": "src/components/ui/theme-toggle.tsx",
+      "size": 1821,
+      "mode": 33206,
+      "sha": "8a22fefecfc2ffa609ffe10eca113f72541abb74"
+    },
+    {
+      "path": "src/components/ui/tooltip.tsx",
+      "size": 1887,
+      "mode": 33206,
+      "sha": "2c333c7d65a54bf489ccce71660fe5d4ad8ad094"
+    },
+    {
+      "path": "src/components/visitor-presence-provider.tsx",
+      "size": 4334,
+      "mode": 33206,
+      "sha": "739c3f7cca3d0e517b699470cc06caafa3ff5fc5"
+    },
+    {
+      "path": "src/data/additional-projects.ts",
+      "size": 14334,
+      "mode": 33206,
+      "sha": "e426e3125d45795afdf8c830e989e18c9dbff645"
+    },
+    {
+      "path": "src/data/projects.ts",
+      "size": 10997,
+      "mode": 33206,
+      "sha": "6d16bd96cae6e5571d984a9b30499533f0833ee6"
+    },
+    {
+      "path": "src/i18n/request.ts",
+      "size": 565,
+      "mode": 33206,
+      "sha": "2d28c74223a94c45ebf463c46795f348a66b7721"
+    },
+    {
+      "path": "src/i18n/routing.ts",
+      "size": 508,
+      "mode": 33206,
+      "sha": "ab7096e54f608c1d712071cd13a633a74363e24c"
+    },
+    {
+      "path": "src/lib/cookie-consent.ts",
+      "size": 306,
+      "mode": 33206,
+      "sha": "11f5fe7964a715eb3e44b4b22f27c12b80b3eac7"
+    },
+    {
+      "path": "src/lib/legal-content.ts",
+      "size": 36901,
+      "mode": 33206,
+      "sha": "2b14b31d12fae0d4e4d32188458e2ef6239e20c8"
+    },
+    {
+      "path": "src/lib/pusher-client.ts",
+      "size": 1225,
+      "mode": 33206,
+      "sha": "34ad6a326de865d45a63d8e921e827853e68966c"
+    },
+    {
+      "path": "src/lib/pusher-server.ts",
+      "size": 831,
+      "mode": 33206,
+      "sha": "c9905a0e789e00db5eaf4e00a9be69b495d4ede3"
+    },
+    {
+      "path": "src/lib/three-config.ts",
+      "size": 715,
+      "mode": 33206,
+      "sha": "b40ca6abc42b5e57a1bab5116e9bf85460be3f8b"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "size": 172,
+      "mode": 33206,
+      "sha": "9fa901a0e17d477494bafed3c8c97c4224e40c9b"
+    },
+    {
+      "path": "src/lib/visitor-counter.ts",
+      "size": 132,
+      "mode": 33206,
+      "sha": "61e10afa21ce79e2e91887f4873a180730b13be7"
+    },
+    {
+      "path": "src/middleware.ts",
+      "size": 265,
+      "mode": 33206,
+      "sha": "f64265125e14e7af440d51d79f307a315ba207b2"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 704,
+      "mode": 33206,
+      "sha": "57031df00a6c319a0972372618e82da50b9afbf0"
+    }
+  ]
+}

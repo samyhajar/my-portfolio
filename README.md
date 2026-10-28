@@ -1,5 +1,11 @@
 # My Portfolio
 
+The current redesign is documented in [the discovery and verification report](docs/portfolio-redesign.md), with before, deployed-reference, and after screenshots in `artifacts/`.
+
+The production release, updated CV, and live verification are documented in [the release report](docs/production-release.md).
+
+Local development renders the source in your current Git branch. `npm install` installs dependencies; it does not download the code currently deployed to Vercel. Run `npm run dev` from this repository and open `http://localhost:3000/en`.
+
 A modern, interactive portfolio website built with Next.js, featuring a 3D tech globe powered by Three.js and React Three Fiber.
 
 ## 🚀 Features
@@ -13,7 +19,7 @@ A modern, interactive portfolio website built with Next.js, featuring a 3D tech 
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Next.js 15.1.6
+- **Framework**: Next.js App Router
 - **Styling**: Tailwind CSS
 - **UI Components**: shadcn/ui
 - **3D Graphics**: Three.js, React Three Fiber, React Three Drei
@@ -43,7 +49,7 @@ Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
 This project is optimized for deployment on Vercel:
 
-1. Push your code to GitHub (already done!)
+1. Push your code to GitHub
 2. Visit [vercel.com](https://vercel.com)
 3. Import your GitHub repository
 4. Vercel will auto-detect Next.js and configure everything
@@ -71,8 +77,8 @@ my-portfolio/
 
 - **Projects**: Edit `src/data/projects.ts` to add/modify projects
 - **Tech Stack**: Update the globe icons in `src/components/ui/tech-globe.tsx`
-- **Styling**: Modify `src/app/globals.css` for global styles
-- **Theme**: Customize colors in `tailwind.config.ts`
+- **Styling**: Modify `src/app/[locale]/globals.css` for global styles
+- **Theme**: Customize the CSS theme tokens in that stylesheet (Tailwind CSS v4)
 
 ## 📄 License
 
@@ -80,5 +86,5 @@ MIT License - feel free to use this portfolio as a template for your own!
 
 ## 🔗 Links
 
-- **Live Demo**: Coming soon on Vercel
+- **Live Demo**: [Production portfolio](https://my-portfolio-rust-eight-12.vercel.app/en)
 - **GitHub**: [samyhajar/my-portfolio](https://github.com/samyhajar/my-portfolio)

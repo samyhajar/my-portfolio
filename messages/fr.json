@@ -43,7 +43,10 @@
         "challenges": "Défis et Solutions",
         "visitSite": "Visiter le site",
         "code": "Code",
-        "nextProject": "Projet suivant"
+        "nextProject": "Projet suivant",
+        "repository": "Dépôt",
+        "privateRepository": "Dépôt privé",
+        "requestDemo": "Demander une démo"
     },
     "Contact": {
         "title": "Travaillons ensemble",
@@ -103,34 +106,170 @@
                 "Système d'évaluation automatisé avec 28 quiz"
             ]
         },
-        "ai-recipe-generator": {
-            "description": "Plateforme de génération de recettes par IA avec planification de repas personnalisée",
-            "longDescription": "Une plateforme complète de génération de recettes alimentée par l'IA qui crée des plans de repas personnalisés en fonction des préférences alimentaires, des ingrédients disponibles et des objectifs nutritionnels. Les fonctionnalités incluent la génération de recettes en temps réel, des suggestions de substitution d'ingrédients et des calendriers de planification des repas.",
-            "role": "Développeur Full Stack",
+        "inDevelopment": "En développement",
+        "corked": {
+            "description": "Une application iOS et Android pour les recettes, le scan des vins, les accords et une cave personnelle. En développement.",
+            "longDescription": "Corked est une application Flutter en cours de développement pour iOS et Android. Elle réunit des recettes assistées par IA, le scan des étiquettes de vin, les accords mets et vins, les listes de courses et une cave personnelle. Supabase gère les comptes, le stockage et les données, tandis que Riverpod gère l’état de l’application. Les aperçus sont des captures en pleine résolution de l’application Android, avec une taille d’affichage et de texte normale.",
+            "role": "Développeur mobile et backend",
             "challenges": [
-                "Mise en œuvre d'une ingénierie de prompt IA efficace pour une qualité de recette constante",
-                "Conception d'un schéma de base de données évolutif pour le stockage des recettes et les préférences des utilisateurs",
-                "Optimisation des coûts d'API tout en maintenant des temps de réponse rapides"
+                "Coordonner les scans de vins et de menus avec la navigation mobile",
+                "Partager les comptes et l’état de l’application entre iOS et Android",
+                "Réunir recettes, accords et cave dans une interface mobile"
             ],
             "outcomes": [
-                "Génération de plus de 10 000 recettes uniques pour les utilisateurs",
-                "Atteinte d'un taux de satisfaction utilisateur de 95 %",
-                "Réduction du temps moyen de planification des repas de 60 %"
+                "Création d’une application multiplateforme en développement actif",
+                "Implémentation des parcours de scan, de recettes et de cave",
+                "Documentation de l’interface réelle avec des captures de l’émulateur Android"
             ]
         },
-        "mining-dashboard": {
-            "description": "Tableau de bord IoT industriel pour la surveillance des équipements miniers en temps réel",
-            "longDescription": "Un tableau de bord IoT de qualité industrielle pour surveiller les équipements et les opérations minières en temps réel. Fournit des informations critiques sur l'état des équipements, les mesures de production, les alertes de sécurité et des recommandations de maintenance prédictive.",
-            "role": "Développeur Full Stack",
+        "liemarie": {
+            "description": "Un portfolio photographique avec reportages, projets personnels, portraits et gestion éditoriale sur mesure.",
+            "longDescription": "Un portfolio photographique centré sur les images plein écran et les galeries éditoriales. Le site présente des reportages, des projets personnels et des portraits avec leurs propres pages. Une administration sur mesure gère les images, leur ordre et la publication. Le projet confirmé est le site liemarie déployé sur lisa-blue.vercel.app, construit avec Next.js, React et Supabase. Les aperçus sont des captures directes du site.",
+            "role": "Développeur full stack",
             "challenges": [
-                "Traitement des données de capteurs à haute fréquence provenant de plus de 100 appareils",
-                "Garantir la fiabilité du système dans des environnements industriels difficiles",
-                "Création d'alertes exploitables à partir de modèles de données complexes"
+                "Mettre les photographies au premier plan sur ordinateur et mobile",
+                "Prendre en charge différents formats de galeries et de projets",
+                "Permettre le classement des images et la modification du contenu dans une administration dédiée"
             ],
             "outcomes": [
-                "Réduction des temps d'arrêt des équipements de 35 %",
-                "Amélioration du temps de réponse aux incidents de sécurité de 50 %",
-                "Économie de 2 millions de dollars par an en frais de maintenance"
+                "Création d’un portfolio en ligne pour reportages, projets personnels et portraits",
+                "Mise en œuvre de pages éditoriales et d’une gestion de contenu sur mesure",
+                "Publication d’un aperçu fonctionnel sur Vercel"
+            ]
+        },
+        "payload-ai-assistant": {
+            "description": "Un assistant de chat intégré à Payload pour rechercher des données, préparer des modifications de collections et générer des rapports KPI.",
+            "longDescription": "Un assistant IA intégré à l’administration de Payload CMS. Il découvre les collections autorisées, recherche des enregistrements et prépare des créations ou modifications à vérifier avant l’enregistrement. Le même chat génère des rapports KPI à partir de calculs déterministes sur les événements et inscriptions, avec des périodes de comparaison. L’interface tient compte de la collection ou de l’enregistrement actuel et présente des résultats structurés, des confirmations et des rapports enregistrés.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Découvrir les schémas en respectant la visibilité des champs et les droits des utilisateurs",
+                "Séparer les modifications proposées des écritures confirmées",
+                "Garantir des calculs KPI déterministes tout en interprétant les demandes par IA"
+            ],
+            "outcomes": [
+                "Intégration de la recherche et des propositions de création ou modification dans Payload",
+                "Vérification et confirmation explicites avant toute modification de collection",
+                "Ajout de rapports KPI avec comparaisons de périodes et enregistrements structurés"
+            ]
+        },
+        "prototype": "Prototype",
+        "earlyAccess": "Accès anticipé",
+        "staging": "Préproduction",
+        "arbeit-plus-crm": {
+            "description": "Un CRM sur mesure pour organisations, contacts, événements, communication et facturation.",
+            "longDescription": "Un CRM auto-hébergé adapté aux activités d’arbeit plus. Des écrans Payload relient organisations, contacts, étiquettes et événements avec recherche et filtres. Un éditeur de courriels gère destinataires, pièces jointes, confirmation et historique. Le projet comprend aussi la facturation PDF et les migrations de données.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Relier les organisations, contacts et événements avec une recherche utile",
+                "Coordonner les destinataires, la vérification et l’historique des communications"
+            ],
+            "outcomes": [
+                "Développement d’une administration CRM sur mesure",
+                "Implémentation de la composition de courriels, des factures et des migrations"
+            ]
+        },
+        "uppilot": {
+            "description": "Un espace de clôture mensuelle pour équipes comptables, documents clients, demandes et vérification.",
+            "longDescription": "UpPilot relie les cabinets comptables et leurs clients dans un processus commun de clôture mensuelle. L’application comprend espaces clients, dépôts de documents, modèles réutilisables, états de tâches et de vérification, et administration des équipes. Le pilote intègre les abonnements et quotas de collaborateurs avec une facturation externe en mode test.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Séparer les accès du cabinet, des collaborateurs et des clients",
+                "Coordonner les processus réutilisables et les limites des abonnements"
+            ],
+            "outcomes": [
+                "Création d’espaces clients pour les documents et la clôture",
+                "Administration des équipes et cycle d’abonnement en mode test"
+            ]
+        },
+        "besho-tattoo": {
+            "description": "Un portfolio artistique et site de réservation avec galeries, disponibilités et administration du studio.",
+            "longDescription": "Un site pour Besho Tattoo associant portfolio visuel, prise de rendez-vous et gestion du studio. Les visiteurs découvrent tatouages, dessins, œuvres et événements, puis choisissent un créneau disponible. Le tableau de bord gère les rendez-vous, clients, galeries, produits et contenus du site.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Associer une identité artistique à une réservation claire",
+                "Relier portfolio, disponibilités et gestion du studio"
+            ],
+            "outcomes": [
+                "Création de galeries de tatouages, dessins et œuvres avec réservation",
+                "Développement d’un tableau de bord pour rendez-vous, clients et contenus"
+            ]
+        },
+        "lenus-pharma": {
+            "description": "Un quiz tactile pour salons avec inscription, résultats et intégration marketing.",
+            "longDescription": "Une application de quiz aux couleurs de Lenus Pharma pour les événements. L’interface guide les visiteurs de l’accueil à l’inscription, aux questions et au résultat. Supabase stocke contenus et sessions; l’administration gère les résultats et exports. L’intégration Omnisend prend en compte le consentement marketing.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Concevoir une interaction tactile simple pour un salon animé",
+                "Relier inscriptions, sessions, résultats et consentement marketing"
+            ],
+            "outcomes": [
+                "Création des interfaces d’accueil, d’inscription, de quiz et de résultats",
+                "Implémentation de l’administration et de l’intégration marketing"
+            ]
+        },
+        "mia-cms": {
+            "description": "Un site éditorial avec catalogue animalier, Payload CMS et demande de rencontre guidée.",
+            "longDescription": "Un site germanophone consacré aux rencontres avec les animaux. Payload gère pages, catégories, profils, images et choix du formulaire. Les visiteurs explorent le catalogue et préparent une demande sans engagement. Le backend conserve les demandes et met les notifications en file d’attente. La prévisualisation utilise des contenus de démonstration identifiés.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Associer une identité éditoriale à des profils animaliers structurés",
+                "Coordonner le stockage des demandes et les notifications"
+            ],
+            "outcomes": [
+                "Création du site éditable, du catalogue et du formulaire guidé",
+                "Validation des demandes et tâches de notification persistantes"
+            ]
+        },
+        "payload-ai-platform": {
+            "description": "La plateforme hébergée de Payload AI pour espaces de travail, clés API, crédits et facturation.",
+            "longDescription": "Une application de contrôle distincte pour Payload AI Assistant. Elle réunit site produit, documentation, espaces authentifiés, clés API, passerelle IA et suivi de consommation. Des réservations de crédits et un journal comptable coordonnent les usages; les webhooks Lemon Squeezy synchronisent abonnements et packs en mode test.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Relier permissions des espaces, clés côté serveur et consommation IA",
+                "Coordonner réservations de crédits, réponses des modèles et webhooks"
+            ],
+            "outcomes": [
+                "Développement du site produit et de l’administration des espaces",
+                "Comptabilisation de la passerelle et synchronisation de facturation en test"
+            ]
+        },
+        "bigboss": {
+            "description": "Un espace d’agence pour clients, projets, configurations CRM et historique opérationnel.",
+            "longDescription": "BigBoss est un prototype interne d’agence construit avec Next.js et Payload. L’espace organisé par projet rassemble clients, configurations, modèles, utilisateurs, documents et historique d’audit. La première phase porte sur la configuration et la gestion; elle ne constitue pas un provisionnement automatique de CRM en production.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Structurer les configurations clients et projets dans un espace commun",
+                "Distinguer les modèles de configuration du provisionnement réel"
+            ],
+            "outcomes": [
+                "Développement des parcours clients, projets et configurations",
+                "Implémentation d’un portail authentifié et d’une console Payload"
+            ]
+        },
+        "thoughts": {
+            "description": "Un prototype de journal PWA avec écriture, calendrier, saisie vocale et chiffrement côté client.",
+            "longDescription": "Thoughts est un prototype de journal personnel avec gestion des entrées, espace d’écriture, calendrier et réglages. Le code comprend la reconnaissance vocale du navigateur et des services utilisant AES-GCM avant le stockage. L’aperçu montre la connexion réelle; le service de journal authentifié n’a pas été vérifié ici.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Coordonner écriture, historique et navigation du calendrier",
+                "Relier les capacités du navigateur au stockage chiffré"
+            ],
+            "outcomes": [
+                "Développement des interfaces du journal, du calendrier et du compte",
+                "Implémentation des fonctions de chiffrement et de leur intégration"
+            ]
+        },
+        "homelab-platform": {
+            "description": "Une interface SvelteKit pour chat IA, fichiers, modèles, conteneurs et état des services auto-hébergés.",
+            "longDescription": "Une interface commune pour Open WebUI, Ollama, Nextcloud, PostgreSQL, Redis et Portainer. SvelteKit fournit navigation, accès intégrés ou externes, liste des modèles et état des services. Des configurations Docker Compose décrivent l’infrastructure associée.",
+            "role": "Développeur full stack et infrastructure",
+            "challenges": [
+                "Fournir une navigation cohérente entre outils indépendants",
+                "Relier vues natives, applications intégrées et services externes"
+            ],
+            "outcomes": [
+                "Développement d’un espace SvelteKit et d’une vue de statut",
+                "Organisation des services IA, stockage, bases et conteneurs avec Compose"
             ]
         }
     },

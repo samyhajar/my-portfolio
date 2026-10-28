@@ -1,11 +1,24 @@
+import { additionalProjects } from "./additional-projects";
+
+export const PROJECT_STATUS_LABELS = {
+  "in-development": "inDevelopment",
+  prototype: "prototype",
+  "early-access": "earlyAccess",
+  staging: "staging",
+} as const;
+
 export interface Project {
   slug: string;
   title: string;
   description: string;
   longDescription: string;
   image: string;
+  previewImages?: string[];
+  imageLayout?: "portrait";
+  status?: keyof typeof PROJECT_STATUS_LABELS;
   tags: string[];
   github?: string;
+  sourceVisibility?: "private" | "public";
   demo?: string;
   featured: boolean;
   year: string;
@@ -23,7 +36,8 @@ export const projects: Project[] = [
     title: "OSFS Formation Portal",
     description: "International digital learning and resource platform for global religious formation",
     longDescription: "A comprehensive digital formation platform developed for the Oblates of St. Francis de Sales. The portal serves as a global hub for spiritual growth, providing localized resources, curriculum management, and community connection tools. Built with a focus on ease of use and high performance, it supports a diverse international community with varying levels of digital literacy.",
-    image: "/projects/osfs-formation.png",
+    image: "/projects/osfs-hero.png",
+    demo: "https://formation.osfs.world/",
     tags: ["Education", "Global", "Next.js"],
     featured: true,
     year: "2024",
@@ -50,7 +64,9 @@ export const projects: Project[] = [
     title: "Ortho Dr. Schuh Patient App",
     description: "Secure mobile-wrapped patient portal for pre- and post-operative document sharing",
     longDescription: "A specialized medical application developed for Dr. Schuh to manage pre- and post-operative care for over 600 patients. The platform provides a secure, mobile-wrapped experience where patients can access personalized treatment plans, surgical checklists, and exercise videos. Features include automated document distribution, secure messaging, and a comprehensive admin backend for patient management.",
-    image: "/projects/ortho-schuh.png",
+    image: "/projects/ortho-schuh-hero.png",
+    demo: "https://app.orthopaede-drschuh.at/",
+    previewImages: ["/projects/ortho-schuh-hero.png", "/projects/ortho-schuh-mobile-1.png", "/projects/ortho-schuh-mobile-2.png"],
     tags: ["Medical", "Django", "PWA"],
     featured: true,
     year: "2024",
@@ -106,53 +122,86 @@ export const projects: Project[] = [
     ]
   },
   {
-    slug: "ai-recipe-generator",
-    title: "AI Recipe Generator",
-    description: "AI-powered recipe generation platform with personalized meal planning",
-    longDescription: "A comprehensive AI-powered recipe generation platform that creates personalized meal plans based on dietary preferences, available ingredients, and nutritional goals. Features include real-time recipe generation, ingredient substitution suggestions, and meal planning calendars.",
-    image: "/projects/recipe-generator.png",
-    tags: ["AI", "Full Stack", "React"],
-    github: "https://github.com/yourusername/ai-recipe-generator",
-    demo: "https://recipe-generator-demo.vercel.app",
-    featured: false,
-    year: "2024",
-    role: "Full Stack Developer",
-    technologies: ["Next.js", "OpenAI API", "Supabase", "Tailwind CSS", "TypeScript", "Flutter", "Swift", "GitHub", "Figma"],
+    slug: "corked",
+    title: "Corked",
+    description: "An iOS and Android app for recipes, wine scanning, pairings, and a personal cellar. Currently in development.",
+    longDescription: "Corked is an ongoing Flutter application for iOS and Android, bringing recipe generation, wine-label scanning, food and wine pairings, grocery lists, and cellar management into one mobile experience. The app uses Supabase for authentication, storage, and data, with Riverpod for state management. The previews are full-resolution captures of the actual Android app at its normal display and font scale.",
+    image: "/projects/corked-home-full.png",
+    github: "https://github.com/samyhajar/corked",
+    sourceVisibility: "private",
+    previewImages: ["/projects/corked-home-full.png", "/projects/corked-recipes.png", "/projects/corked-create.png"],
+    imageLayout: "portrait",
+    status: "in-development",
+    tags: ["iOS", "Android", "Flutter"],
+    featured: true,
+    year: "2026",
+    role: "Mobile & Backend Developer",
+    technologies: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Riverpod", "RevenueCat"],
     challenges: [
-      "Implementing efficient AI prompt engineering for consistent recipe quality",
-      "Designing a scalable database schema for recipe storage and user preferences",
-      "Optimizing API costs while maintaining fast response times"
+      "Coordinating camera-based wine and menu scanning with mobile navigation",
+      "Sharing authentication and app state across the iOS and Android experiences",
+      "Combining recipe, pairing, and cellar workflows in a single mobile interface"
     ],
     outcomes: [
-      "Generated over 10,000 unique recipes for users",
-      "Achieved 95% user satisfaction rate",
-      "Reduced average meal planning time by 60%"
+      "Built a cross-platform application that is actively in development",
+      "Implemented wine-label scanning, recipe, and cellar workflows",
+      "Captured the actual Android emulator interface for portfolio previews"
     ],
-    color: "#eab308" // yellow-500
+    color: "#9dc94a",
+    gallery: ["/projects/corked-home-full.png", "/projects/corked-recipes.png", "/projects/corked-create.png"]
   },
   {
-    slug: "mining-dashboard",
-    title: "Mining Operations Dashboard",
-    description: "Industrial IoT dashboard for real-time mining equipment monitoring",
-    longDescription: "An industrial-grade IoT dashboard for monitoring mining equipment and operations in real-time. Provides critical insights into equipment health, production metrics, safety alerts, and predictive maintenance recommendations.",
-    image: "/projects/mining-dashboard.png",
-    tags: ["IoT", "Industrial", "Real-time"],
-    featured: false,
-    year: "2023",
+    slug: "liemarie",
+    title: "liemarie - Photography Portfolio",
+    description: "An image-led photography portfolio with reportages, personal projects, portraits, and a custom editorial CMS.",
+    longDescription: "A photography portfolio built around full-screen imagery and editorial galleries. The site presents reportages, personal projects, and portraits, with dedicated project pages and content management for images, ordering, and publication. The verified project is the liemarie site deployed at lisa-blue.vercel.app, built with Next.js, React, and Supabase. Its previews are direct captures of the running website.",
+    image: "/projects/liemarie-home.png",
+    tags: ["Photography", "CMS", "Next.js"],
+    demo: "https://lisa-blue.vercel.app/",
+    featured: true,
+    year: "2026",
     role: "Full Stack Developer",
-    technologies: ["React", "Node.js", "MQTT", "InfluxDB", "Grafana", "GitHub", "Tailwind CSS", "Figma"],
+    technologies: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS", "Vercel"],
     challenges: [
-      "Processing high-frequency sensor data from 100+ devices",
-      "Ensuring system reliability in harsh industrial environments",
-      "Creating actionable alerts from complex data patterns"
+      "Making photography the focus across desktop and mobile layouts",
+      "Supporting varied editorial galleries and project presentation formats",
+      "Providing image ordering and content editing in a custom administration interface"
     ],
     outcomes: [
-      "Reduced equipment downtime by 35%",
-      "Improved safety incident response time by 50%",
-      "Saved $2M annually in maintenance costs"
+      "Built a live portfolio for reportages, personal projects, and portraits",
+      "Implemented editorial project pages and custom content management",
+      "Published a working preview on Vercel"
     ],
-    color: "#f97316" // orange-500
-  }
+    color: "#7d725f",
+    gallery: ["/projects/liemarie-home.png", "/projects/liemarie-reportages.png", "/projects/liemarie-project.png"]
+  },
+  {
+    slug: "payload-ai-assistant",
+    title: "Payload AI Assistant",
+    description: "An embedded Payload chat assistant for finding records, preparing collection changes, and generating KPI reports.",
+    longDescription: "An AI assistant embedded in Payload CMS administration. It discovers enabled collections, searches records, and prepares create or update proposals that the user reviews before saving. The same chat generates KPI reports from deterministic event and registration calculations, including comparison periods. Its interface stays aware of the current collection or record and presents structured results, confirmation cards, and saved reports.",
+    image: "/projects/payload-assistant-search.png",
+    github: "https://github.com/samyhajar/payload-report-ai-demo",
+    sourceVisibility: "private",
+    tags: ["Payload CMS", "AI", "Analytics"],
+    featured: true,
+    year: "2026",
+    role: "Full Stack Developer",
+    technologies: ["Payload CMS", "Next.js", "React", "TypeScript", "PostgreSQL", "Ollama", "Zod"],
+    challenges: [
+      "Discovering collection schemas while respecting field visibility and user permissions",
+      "Separating proposed collection changes from confirmed writes",
+      "Keeping KPI calculations deterministic while using AI to interpret requests"
+    ],
+    outcomes: [
+      "Embedded record search and create/update proposals in the Payload admin",
+      "Implemented explicit review and confirmation before collection mutations",
+      "Added KPI reports with period comparisons and structured report records"
+    ],
+    color: "#5e7563",
+    gallery: ["/projects/payload-assistant-search.png", "/projects/payload-assistant-proposal.png", "/projects/payload-assistant-report.png"]
+  },
+  ...additionalProjects,
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {

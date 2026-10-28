@@ -1,0 +1,18 @@
+{
+  "base": "https://my-portfolio-rust-eight-12.vercel.app",
+  "authStatuses": [
+    200
+  ],
+  "checks": [
+    "no realtime socket before consent",
+    "first production session connects to presence",
+    "another browser session increments the live count",
+    "both sessions see the same visitor count",
+    "live counter does not overlap desktop navigation",
+    "closing the second session decrements the count",
+    "presence authorization returns 200",
+    "revoking consent removes the counter",
+    "revoking consent closes the realtime socket"
+  ],
+  "status": "passed"
+}
