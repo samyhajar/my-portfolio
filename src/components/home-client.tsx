@@ -1,32 +1,29 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import { Project } from "@/data/projects";
 import { ContactModal } from "@/components/ui/contact-modal";
 import { Button } from "@/components/ui/button";
 import { useLocale, useTranslations } from "next-intl";
 import { FeaturedProjects } from "@/components/sections/featured-projects";
-
-const HeroDynamic = dynamic(() => import("@/components/sections/hero").then(mod => mod.Hero), { ssr: true });
-const TechGlobeDynamic = dynamic(() => import("@/components/ui/tech-globe").then(mod => mod.TechGlobe), { ssr: false });
+import { Hero } from "@/components/sections/hero";
+import { LeadProject } from "@/components/sections/lead-project";
+import { getProjectStage, sortProjectsByRecent } from "@/lib/project-order";
 
 export function HomeClient({ featuredProjects }: { featuredProjects: Project[] }) {
     const t = useTranslations("Contact");
     const locale = useLocale();
     const resumePath = `/${locale}/resume`;
+    const nowBuilding = sortProjectsByRecent(featuredProjects.filter(project => getProjectStage(project) === "development"))[0];
+    const werkzeugkiste = featuredProjects.find(project => project.slug === "werkzeugkiste");
 
     return (
         <>
-            {/* Hero Section */}
-            <section id="home">
-                <HeroDynamic />
-            </section>
+            <Hero nowBuilding={nowBuilding} />
+
+            {werkzeugkiste && <LeadProject project={werkzeugkiste} track="A1" image="/projects/werkzeugkiste-lead.jpg" first />}
 
             {/* Featured Projects Section */}
             <FeaturedProjects projects={featuredProjects} />
-
-            {/* Skills Section - 3D Globe */}
-            <TechGlobeDynamic />
 
             {/* Contact Section */}
             <section id="contact" className="py-16 sm:py-20 px-4 sm:px-6">

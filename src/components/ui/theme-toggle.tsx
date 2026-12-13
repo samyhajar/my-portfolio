@@ -40,9 +40,9 @@ export function ThemeToggle() {
                     className="flex items-center justify-center"
                 >
                     {resolvedTheme === "dark" ? (
-                        <Moon className="w-5 h-5 text-brand" />
+                        <Moon className="w-5 h-5" />
                     ) : (
-                        <Sun className="w-5 h-5 text-brand" />
+                        <Sun className="w-5 h-5" />
                     )}
                 </motion.div>
             </AnimatePresence>

@@ -13,8 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t("description"),
   };
 }
-import { Geist, Geist_Mono } from "next/font/google";
-import localFont from "next/font/local";
+import { Besley, Geist_Mono, Libre_Franklin } from "next/font/google";
 import "./globals.css";
 import { CookieConsentProvider } from "@/components/cookie-consent-provider";
 import { Footer } from "@/components/footer";
@@ -27,21 +26,12 @@ import {
   isCookieConsentChoice,
 } from "@/lib/cookie-consent";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+const besley = Besley({ variable: "--font-besley", subsets: ["latin"] });
+const franklin = Libre_Franklin({ variable: "--font-franklin", subsets: ["latin"] });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-import { GlobalSidebars } from "@/components/global-sidebars";
-
-const haloHandletter = localFont({
-  src: "../../../public/fonts/HaloHandletter.otf",
-  variable: "--font-halo-handletter",
-});
+// Runs before first paint: plays the count-in once per session, never under reduced motion.
+const introScript = `try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("intro")){sessionStorage.setItem("intro","1");document.documentElement.dataset.intro="1"}}catch(e){}`;
 
 export default async function RootLayout({
   children,
@@ -67,28 +57,24 @@ export default async function RootLayout({
     : null;
 
   return (
-    <html lang={locale} suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${haloHandletter.variable} antialiased`}
-      >
+    // The font variables sit on <html> so the theme's font-family resolves there.
+    <html lang={locale} className={`${besley.variable} ${franklin.variable} ${geistMono.variable}`} suppressHydrationWarning>
+      <body className="antialiased">
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
+        <div className="count-in" aria-hidden="true">
+          {[1, 2, 3, 4].map(n => (
+            <span key={n} style={{ "--n": n - 1, "--beat": n === 4 ? "var(--rec)" : undefined } as React.CSSProperties}>{n}</span>
+          ))}
+        </div>
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider
             attribute="class"
-            defaultTheme="system"
+            defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
           >
             <CookieConsentProvider initialChoice={initialConsent}>
               <VisitorPresenceProvider>
-                {/* Global Background */}
-                <div className="fixed inset-0 -z-10 h-full w-full bg-white dark:bg-neutral-950 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]">
-                  <div className="absolute left-0 right-0 top-0 -z-10 m-auto h-[320px] w-[320px] rounded-full bg-[#dfe8dc] opacity-30 blur-[108px] dark:bg-[#7f9684]/10" />
-                  <div className="absolute left-[12%] top-16 -z-10 h-[220px] w-[220px] rounded-full bg-[#cfdcc8]/45 blur-[120px] dark:bg-[#5e7563]/10" />
-                  <div className="absolute right-0 top-0 -z-10 h-full w-full bg-gradient-to-b from-transparent via-[#e4ece1]/70 to-transparent dark:via-[#7f9684]/8" />
-                </div>
-
-                <GlobalSidebars />
-
                 <SmoothScroll>
                   <Navigation />
                   <div>{children}</div>

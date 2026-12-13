@@ -1,129 +1,77 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
-import { ArrowRight, ChevronDown } from "lucide-react";
-import { motion, Variants } from "framer-motion";
-import { GooeyText } from "@/components/ui/gooey-text-morphing";
-import { useLenis } from "@/components/smooth-scroll";
+import { Fragment, type CSSProperties, type MouseEvent } from "react";
+import { ArrowDown } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
+import { Button } from "@/components/ui/button";
+import { ContactModal } from "@/components/ui/contact-modal";
+import { GrooveCanvas } from "@/components/ui/groove-canvas";
+import { useLenis } from "@/components/smooth-scroll";
+import type { Project } from "@/data/projects";
 
-const containerVariants: Variants = {
-    hidden: { opacity: 0 },
-    visible: {
-        opacity: 1,
-        transition: {
-            staggerChildren: 0.05,
-            delayChildren: 0.1,
-        },
-    },
-};
+const delay = (seconds: number) => ({ "--d": `${seconds}s` }) as CSSProperties;
 
-const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-        opacity: 1,
-        y: 0,
-        transition: {
-            duration: 0.6,
-            ease: "easeOut",
-        },
-    },
-};
+// Every letter gets its place in the stagger; the words are the masks they rise out of (styles in globals.css).
+function Letters({ text, from }: { text: string; from: number }) {
+    const words = text.split(" ");
+    return words.map((word, w) => {
+        const before = from + words.slice(0, w).join("").length;
+        return (
+            <Fragment key={w}>
+                <span className="word">
+                    {Array.from(word, (letter, l) => <span key={l} className="char" style={{ "--i": before + l } as CSSProperties}>{letter}</span>)}
+                </span>{" "}
+            </Fragment>
+        );
+    });
+}
 
-export function Hero() {
+export function Hero({ nowBuilding }: { nowBuilding?: Project }) {
     const t = useTranslations("Hero");
     const lenis = useLenis();
+    const hook = t("hook");
+    const headline = t("headline");
 
-    const scrollToProjects = (e: React.MouseEvent) => {
-        e.preventDefault();
-        if (lenis) lenis.scrollTo('#projects', { offset: -100 });
-        else document.getElementById('projects')?.scrollIntoView();
+    const scrollToWork = (event: MouseEvent) => {
+        event.preventDefault();
+        if (lenis) lenis.scrollTo("#projects", { offset: -64 });
+        else document.getElementById("projects")?.scrollIntoView();
     };
 
-    // Helper to get array from translations
-    const morphingTexts = t.raw("morphingTexts");
-
     return (
-        <section className="relative flex min-h-[calc(100svh-4rem)] items-center justify-center overflow-hidden px-4 py-20 sm:px-6 xl:min-h-screen xl:py-0">
-            {/* Main Content */}
-            <motion.div
-                variants={containerVariants}
-                initial="hidden"
-                animate="visible"
-                className="max-w-[1400px] mx-auto w-full relative z-10"
-            >
-                <div className="flex flex-col xl:flex-row items-center justify-center gap-9 sm:gap-14 xl:gap-20">
-                    {/* Left Column - Name */}
-                    <motion.div variants={itemVariants} className="text-center xl:text-right flex-1 w-full xl:min-w-0">
-                        <h1 className="text-5xl sm:text-6xl md:text-7xl xl:text-9xl font-bold tracking-tighter text-neutral-900 dark:text-white break-words">
-                            {t("title")}
-                        </h1>
-                        <p className="text-sm sm:text-base md:text-xl xl:text-2xl text-neutral-600 dark:text-neutral-300 mt-3 sm:mt-4 font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase">
-                            {t("role")}
-                        </p>
-                    </motion.div>
+        // "dark" keeps the hero on the record in the light theme too.
+        <section id="home" className="hero dark relative isolate overflow-clip text-foreground">
+            <GrooveCanvas />
+            <div className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1540px] flex-col px-5 pb-[calc(14svh+2.5rem)] pt-10 sm:px-8 sm:pt-14 xl:px-12">
+                <p className="rise font-mono text-sm text-muted-foreground">{t("role")} · {t("location")}</p>
 
-                    {/* Right Column - Morphing Sentence */}
-                    <motion.div variants={itemVariants} className="flex-1 w-full xl:min-w-0 flex justify-center xl:justify-start overflow-visible">
-                        <div className="flex flex-col items-start gap-0 sm:gap-2 pl-4 sm:pl-0">
-                            <span className="text-5xl sm:text-6xl md:text-7xl xl:text-9xl font-apple text-[#5e7563]/55 dark:text-[#d7e2d3]/55 shrink-0 italic -mb-4 sm:-mb-8 xl:-mb-14 -ml-4 sm:-ml-8 xl:-ml-12 transition-colors duration-300">
-                                {t("iBuild")}
-                            </span>
-                            <div className="h-[50px] sm:h-[60px] md:h-[75px] xl:h-[90px] w-[280px] sm:w-[400px] xl:w-[600px] flex items-center justify-start overflow-visible">
-                                <GooeyText
-                                    texts={morphingTexts}
-                                    morphTime={1}
-                                    cooldownTime={2}
-                                    className="text-4xl sm:text-5xl md:text-6xl xl:text-8xl font-bold leading-tight"
-                                    textClassName="brand-gradient text-left leading-tight"
-                                />
-                            </div>
+                <h1 aria-label={`${hook} ${headline}`} className="hero-h1 mt-6 font-display text-[clamp(2rem,10.2vw,3.25rem)] font-medium leading-[1.04] tracking-[-0.02em] sm:mt-8 sm:text-[clamp(3.25rem,6.4vw,7rem)]">
+                    <span aria-hidden="true" className="text-muted-foreground"><Letters text={hook} from={0} /></span>
+                    <span aria-hidden="true"><Letters text={headline} from={hook.replace(/ /g, "").length} /></span>
+                </h1>
+
+                <div className="mt-auto grid gap-8 pt-12 lg:grid-cols-12 lg:items-end">
+                    <p className="rise max-w-[54ch] leading-relaxed text-muted-foreground lg:col-span-5" style={delay(1.1)}>{t("description")}</p>
+                    <div className="rise flex flex-wrap items-center gap-x-8 gap-y-5 lg:col-span-7 lg:justify-end" style={delay(1.25)}>
+                        {nowBuilding && (
+                            <Link href={`/projects/${nowBuilding.slug}`} className="group inline-flex min-h-11 items-center gap-3 rounded-sm font-mono text-sm text-muted-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
+                                <span aria-hidden="true" className="rec-light size-2 rounded-full bg-rec" style={delay(1.9)} />
+                                <span>{t("nowBuilding")} <span className="text-foreground underline-offset-4 group-hover:underline">{nowBuilding.title}</span></span>
+                            </Link>
+                        )}
+                        <div className="flex flex-wrap gap-3">
+                            <Button asChild size="lg" className="h-12 px-6 text-[0.95rem]">
+                                <a href="#projects" onClick={scrollToWork}>{t("viewProjects")}<ArrowDown aria-hidden="true" /></a>
+                            </Button>
+                            {/* From md up the header already carries this button. */}
+                            <ContactModal>
+                                <Button variant="outline" size="lg" className="h-12 px-6 text-[0.95rem] md:hidden">{t("bookCall")}</Button>
+                            </ContactModal>
                         </div>
-                    </motion.div>
+                    </div>
                 </div>
-
-
-                {/* Description */}
-                <motion.p
-                    variants={itemVariants}
-                    className="text-sm sm:text-base md:text-lg text-neutral-700 dark:text-neutral-300 max-w-2xl mx-auto leading-relaxed mt-8 sm:mt-12 xl:mt-16 text-center px-4"
-                >
-                    {t("description")}
-                </motion.p>
-
-                {/* CTA Button */}
-                <motion.div
-                    variants={itemVariants}
-                    className="mt-8 sm:mt-10 xl:mt-12 text-center"
-                >
-                    <motion.div
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                        className="inline-block"
-                    >
-                        <Button asChild size="lg" className="gap-2 rounded-full px-6 sm:px-8 text-sm sm:text-base bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 hover:bg-neutral-800 dark:hover:bg-neutral-100">
-                            <a href="#projects" onClick={scrollToProjects}>
-                                {t("viewProjects")}
-                                <ArrowRight className="w-4 h-4" />
-                            </a>
-                        </Button>
-                    </motion.div>
-                </motion.div>
-            </motion.div>
-
-
-
-            {/* Scroll Down Indicator */}
-            <motion.button
-                onClick={scrollToProjects}
-                initial={{ opacity: 0, y: -20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 1, duration: 0.6, repeat: Infinity, repeatType: "reverse", repeatDelay: 1 }}
-                className="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white transition-colors cursor-pointer"
-                aria-label="Scroll to Projects"
-            >
-                <ChevronDown className="w-5 h-5 sm:w-6 sm:h-6 animate-bounce" />
-            </motion.button>
+            </div>
         </section>
     );
 }

@@ -3,6 +3,11 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin();
 
+// The imprint shows "[BUSINESS ADDRESS]" until this is set; that must never reach production.
+if (process.env.VERCEL_ENV === "production" && !process.env.NEXT_PUBLIC_BUSINESS_ADDRESS) {
+  throw new Error("Set NEXT_PUBLIC_BUSINESS_ADDRESS before deploying to production.");
+}
+
 const nextConfig: NextConfig = {
   async redirects() {
     return [{

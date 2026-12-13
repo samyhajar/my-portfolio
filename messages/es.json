@@ -17,17 +17,14 @@
         }
     },
     "Hero": {
-        "title": "Samy Hajar",
-        "role": "Desarrollador Full Stack",
-        "iBuild": "Creo",
-        "morphingTexts": [
-            "Experiencias",
-            "Soluciones",
-            "Productos",
-            "El Futuro"
-        ],
-        "description": "Transformo problemas complejos en soluciones elegantes mediante el diseño visual, el prototipado rápido y las habilidades de interacción.",
+        "role": "Desarrollador full-stack",
+        "location": "Viena",
+        "hook": "Antes, músico.",
+        "headline": "Hoy desarrollo aplicaciones web y móviles para clínicas, ONG y estudios.",
+        "description": "Trabajo con Next.js, Flutter, Supabase y Postgres, y también desarrollo plugins de WordPress y sitios web para clientes. De 2012 a 2020 di conciertos con una banda y compuse y produje música para publicidad.",
         "viewProjects": "Ver proyectos",
+        "nowBuilding": "En desarrollo:",
+        "bookCall": "Reservar una llamada",
         "liveVisitors": {
             "label": "Visitantes en directo",
             "count": "{count, plural, one {# persona está aquí ahora} other {# personas están aquí ahora}}",
@@ -64,6 +61,14 @@
         "projects": "Proyectos",
         "archives": "Ver todos los archivos",
         "viewProject": "Ver Proyecto",
+        "inDevelopment": "En desarrollo",
+        "prototype": "Prototipo",
+        "earlyAccess": "Acceso anticipado",
+        "staging": "Preproducción",
+        "released": "Publicado",
+        "pastWork": "Trabajo anterior",
+        "caseStudy": "Caso de estudio",
+        "liveSite": "Ver el sitio",
         "osfs-formation": {
             "description": "Plataforma internacional de recursos y aprendizaje digital para la formación religiosa global",
             "longDescription": "Una plataforma integral de formación digital desarrollada para los Oblatos de San Francisco de Sales. El portal sirve como centro global para el crecimiento espiritual, proporcionando recursos localizados, gestión de currículos y herramientas de conexión comunitaria.",
@@ -95,7 +100,7 @@
             ]
         },
         "werkzeugkiste": {
-            "description": "LMS avanzado para la inclusión social con generación automatizada de certificados PDF y seguimiento del progreso.",
+            "description": "Una plataforma de aprendizaje para arbeit plus, donde personas en búsqueda de empleo adquieren competencias digitales básicas. Completan cursos y cuestionarios, y sus certificados se emiten automáticamente en PDF.",
             "longDescription": "Una plataforma de aprendizaje digital robusta desarrollada para 'arbeit plus'. Cuenta con la creación automatizada de certificados de módulos utilizando PDFKit, seguimiento granular del progreso de las lecciones, cuestionarios interactivos y un backend de administración integral para la gestión dinámica de módulos.",
             "role": "Desarrollador Full Stack",
             "challenges": [
@@ -110,7 +115,6 @@
                 "Sistema de evaluación automatizado con 28 cuestionarios"
             ]
         },
-        "inDevelopment": "En desarrollo",
         "corked": {
             "description": "Una aplicación para iOS y Android con recetas, escaneo de vinos, maridajes y bodega personal. En desarrollo.",
             "longDescription": "Corked es una aplicación Flutter en desarrollo para iOS y Android. Reúne recetas asistidas por IA, escaneo de etiquetas de vino, maridajes, listas de la compra y una bodega personal. Supabase gestiona la autenticación, el almacenamiento y los datos; Riverpod gestiona el estado de la aplicación. Las vistas previas son capturas a resolución completa de la aplicación Android, con escala de pantalla y texto normales.",
@@ -156,9 +160,6 @@
                 "Informes KPI con comparaciones de periodos y registros estructurados"
             ]
         },
-        "prototype": "Prototipo",
-        "earlyAccess": "Acceso anticipado",
-        "staging": "Preproducción",
         "arbeit-plus-crm": {
             "description": "Un CRM a medida para organizaciones, contactos, eventos, comunicación y facturación.",
             "longDescription": "Un CRM autoalojado adaptado a arbeit plus. Sus pantallas Payload conectan organizaciones, contactos, etiquetas y eventos con búsqueda y filtros. El editor de correo gestiona destinatarios, adjuntos, confirmación e historial. El proyecto incluye facturas PDF y migraciones de datos.",
@@ -276,8 +277,6 @@
                 "Organización de servicios de IA, archivos, bases y contenedores con Compose"
             ]
         },
-        "released": "Publicado",
-        "pastWork": "Trabajo anterior",
         "widgeter": {
             "description": "Una app Flutter para compartir notas, dibujos y fotos mediante widgets de inicio de iOS.",
             "longDescription": "Widgeter conecta una app de mensajería Flutter con una extensión nativa de WidgetKit. Incluye cuentas, solicitudes de amistad, conversaciones y un editor de texto, dibujos y fotos. Supabase gestiona las cuentas y mensajes; un grupo compartido transmite los contenidos recibidos al widget SwiftUI. La aplicación está en desarrollo.",
