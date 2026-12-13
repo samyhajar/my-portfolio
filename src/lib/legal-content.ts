@@ -5,8 +5,8 @@ export const LEGAL_UPDATED_AT = "2026-04-03";
 export const legalOwner = {
   name: "Samy Hajar",
   email: "samy.hajar@gmail.com",
-  street: "Beckmanngasse 74/8-9",
-  postalCode: "1150",
+  // The real address comes from the environment so it never lives in the repository.
+  address: process.env.NEXT_PUBLIC_BUSINESS_ADDRESS ?? "[BUSINESS ADDRESS]",
   city: "Vienna",
   cityDe: "Wien",
   country: "Austria",
@@ -68,7 +68,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           ],
           bullets: [
             legalOwner.name,
-            `${legalOwner.street}, ${legalOwner.postalCode} ${legalOwner.city}, ${legalOwner.country}`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -170,8 +170,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           title: "Provider information",
           bullets: [
             legalOwner.name,
-            legalOwner.street,
-            `${legalOwner.postalCode} ${legalOwner.city}, ${legalOwner.country}`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -221,7 +220,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           ],
           bullets: [
             legalOwner.name,
-            `${legalOwner.street}, ${legalOwner.postalCode} ${legalOwner.cityDe}, ${legalOwner.countryDe}`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -323,8 +322,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           title: "Anbieter",
           bullets: [
             legalOwner.name,
-            legalOwner.street,
-            `${legalOwner.postalCode} ${legalOwner.cityDe}, ${legalOwner.countryDe}`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -374,7 +372,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           ],
           bullets: [
             legalOwner.name,
-            `${legalOwner.street}, ${legalOwner.postalCode} Vienne, Autriche`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -476,8 +474,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           title: "Éditeur du site",
           bullets: [
             legalOwner.name,
-            legalOwner.street,
-            `${legalOwner.postalCode} Vienne, Autriche`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -527,7 +524,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           ],
           bullets: [
             legalOwner.name,
-            `${legalOwner.street}, ${legalOwner.postalCode} Viena, Austria`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
@@ -629,8 +626,7 @@ export const legalCopy: Record<LegalLocale, LegalCopy> = {
           title: "Titular del sitio",
           bullets: [
             legalOwner.name,
-            legalOwner.street,
-            `${legalOwner.postalCode} Viena, Austria`,
+            legalOwner.address,
             legalOwner.email,
           ],
         },
