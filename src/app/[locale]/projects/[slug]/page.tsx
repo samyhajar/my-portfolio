@@ -54,11 +54,11 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
     return (
         <main className="min-h-screen bg-transparent selection:bg-neutral-900 selection:text-white dark:selection:bg-white dark:selection:text-neutral-900">
             <div className="max-w-[1800px] mx-auto px-4 sm:px-8">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-20 pt-32 pb-20">
+                <div className="grid grid-cols-1 gap-8 pt-12 pb-16 md:pt-16 lg:grid-cols-12 xl:gap-20 xl:pt-32 xl:pb-20">
 
                     {/* Left Column - Sticky Title & Meta */}
-                    <div className="lg:col-start-2 lg:col-span-4 relative z-20">
-                        <div className="lg:sticky lg:top-32 space-y-8 lg:space-y-12">
+                    <div className="relative z-20 lg:col-span-5 xl:col-start-2 xl:col-span-4">
+                        <div className="xl:sticky xl:top-32 space-y-8 xl:space-y-12">
                             {/* Back Link */}
                             <motion.div
                                 initial={{ opacity: 0, x: -20 }}
@@ -95,7 +95,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{ duration: 0.5, delay: 0.2 }}
-                                    className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-neutral-900 dark:text-white leading-[0.9]"
+                                    className="text-4xl sm:text-5xl md:text-6xl xl:text-8xl font-bold tracking-tighter text-neutral-900 dark:text-white leading-[0.9]"
                                 >
                                     {project.title}
                                 </motion.h1>
@@ -104,7 +104,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{ duration: 0.5, delay: 0.3 }}
-                                    className="text-xl md:text-2xl text-neutral-600 dark:text-neutral-400 max-w-xl leading-relaxed"
+                                    className="text-base sm:text-lg xl:text-2xl text-neutral-600 dark:text-neutral-400 max-w-xl leading-relaxed"
                                 >
                                     {localizedProject.description}
                                 </motion.p>
@@ -116,7 +116,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                     </div>
 
                     {/* Right Column - Visuals & Content */}
-                    <div className="lg:col-start-7 lg:col-span-5 space-y-12 lg:space-y-24 lg:pt-32">
+                    <div className="space-y-12 lg:col-span-7 xl:col-start-7 xl:col-span-5 xl:space-y-24 xl:pt-32">
                         {/* Carousel or 3D Image Container */}
                         <div className="w-full">
                             {project.gallery && project.gallery.length > 0 ? (
@@ -134,10 +134,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.5 }}
-                                className="md:col-span-2 p-8 rounded-3xl bg-white/5 dark:bg-neutral-900/50 backdrop-blur-md border border-neutral-200 dark:border-neutral-800 space-y-4"
+                                className="md:col-span-2 p-5 sm:p-6 xl:p-8 rounded-3xl bg-white/5 dark:bg-neutral-900/50 backdrop-blur-md border border-neutral-200 dark:border-neutral-800 space-y-4"
                             >
                                 <h3 className="text-sm font-mono uppercase tracking-wider text-neutral-500">{t("overview")}</h3>
-                                <p className="text-xl md:text-2xl font-light leading-relaxed text-neutral-800 dark:text-neutral-200">
+                                <p className="text-base sm:text-lg xl:text-2xl font-light leading-relaxed text-neutral-800 dark:text-neutral-200">
                                     {localizedProject.longDescription}
                                 </p>
                             </motion.div>
@@ -148,7 +148,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.5, delay: 0.1 }}
-                                className="p-8 rounded-3xl bg-neutral-100 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 space-y-6"
+                                className="p-5 sm:p-6 xl:p-8 rounded-3xl bg-neutral-100 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 space-y-6"
                             >
                                 <h3 className="text-sm font-mono uppercase tracking-wider text-neutral-500">{t("techStack")}</h3>
                                 <div className="flex flex-wrap gap-2">
@@ -171,7 +171,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                     whileInView={{ opacity: 1, y: 0 }}
                                     viewport={{ once: true }}
                                     transition={{ duration: 0.5, delay: 0.2 }}
-                                    className="p-8 rounded-3xl bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 space-y-6"
+                                    className="p-5 sm:p-6 xl:p-8 rounded-3xl bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 space-y-6"
                                 >
                                     <h3 className="text-sm font-mono uppercase tracking-wider opacity-70">{t("impact")}</h3>
                                     <ul className="space-y-4">
@@ -192,7 +192,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                                     whileInView={{ opacity: 1, y: 0 }}
                                     viewport={{ once: true }}
                                     transition={{ duration: 0.5, delay: 0.3 }}
-                                    className="md:col-span-2 p-8 rounded-3xl bg-gradient-to-br from-neutral-50 to-neutral-100 dark:from-neutral-900 dark:to-neutral-950 border border-neutral-200 dark:border-neutral-800 space-y-6"
+                                    className="md:col-span-2 p-5 sm:p-6 xl:p-8 rounded-3xl bg-gradient-to-br from-neutral-50 to-neutral-100 dark:from-neutral-900 dark:to-neutral-950 border border-neutral-200 dark:border-neutral-800 space-y-6"
                                 >
                                     <h3 className="text-sm font-mono uppercase tracking-wider text-neutral-500">{t("challenges")}</h3>
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

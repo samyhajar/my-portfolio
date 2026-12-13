@@ -85,7 +85,7 @@ export function CookieConsentProvider({
         type="button"
         onClick={() => setIsPreferencesOpen(true)}
         aria-label={t("openSettings")}
-        className="fixed bottom-5 right-5 z-[80] inline-flex h-12 w-12 items-center justify-center rounded-full border border-neutral-200/80 bg-white/95 text-neutral-700 shadow-xl shadow-neutral-300/30 backdrop-blur-xl transition-colors hover:border-neutral-900 hover:text-neutral-900 dark:border-neutral-800/80 dark:bg-neutral-950/95 dark:text-neutral-200 dark:shadow-black/30 dark:hover:border-white dark:hover:text-white"
+        className="fixed bottom-5 right-5 z-[80] hidden h-12 w-12 items-center justify-center rounded-full border border-neutral-200/80 bg-white/95 text-neutral-700 shadow-xl shadow-neutral-300/30 backdrop-blur-xl transition-colors hover:border-neutral-900 hover:text-neutral-900 dark:border-neutral-800/80 dark:bg-neutral-950/95 dark:text-neutral-200 dark:shadow-black/30 dark:hover:border-white dark:hover:text-white xl:inline-flex"
       >
         <Cookie className="h-5 w-5" />
         <span className="sr-only">{t("openSettings")}</span>
@@ -93,7 +93,7 @@ export function CookieConsentProvider({
 
       {choice === null || isPreferencesOpen ? (
         <div className="fixed inset-x-0 bottom-4 z-[70] px-4 sm:bottom-6 sm:px-6">
-          <div className="mx-auto max-w-3xl rounded-[2rem] border border-neutral-200/80 bg-white/95 p-5 shadow-2xl shadow-neutral-300/30 backdrop-blur-xl dark:border-neutral-800/80 dark:bg-neutral-950/95 dark:shadow-black/30 sm:p-6">
+          <div className="mx-auto max-h-[calc(100svh-2rem)] max-w-3xl overflow-y-auto rounded-[2rem] border border-neutral-200/80 bg-white/95 p-5 shadow-2xl shadow-neutral-300/30 backdrop-blur-xl dark:border-neutral-800/80 dark:bg-neutral-950/95 dark:shadow-black/30 sm:p-6">
             <div className="space-y-3">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
                 {t("title")}

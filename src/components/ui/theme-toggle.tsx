@@ -17,7 +17,7 @@ export function ThemeToggle() {
 
     if (!mounted) {
         return (
-            <Button variant="ghost" size="icon" className="rounded-full w-10 h-10">
+            <Button variant="ghost" size="icon" className="rounded-full w-11 h-11">
                 <div className="w-5 h-5" />
             </Button>
         );
@@ -28,7 +28,7 @@ export function ThemeToggle() {
             variant="ghost"
             size="icon"
             onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-            className="relative rounded-full w-10 h-10 overflow-hidden"
+            className="relative rounded-full w-11 h-11 overflow-hidden"
         >
             <AnimatePresence mode="wait" initial={false}>
                 <motion.div

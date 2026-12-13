@@ -45,7 +45,7 @@ export function ProjectCarousel({ images, alt, layout }: ProjectCarouselProps) {
     if (!images || images.length === 0) return null;
 
     return (
-        <div data-project-gallery data-image-layout={layout} className={`relative group w-full rounded-2xl overflow-hidden bg-neutral-100 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 shadow-2xl ${layout === "portrait" ? "mx-auto aspect-[45/101] max-w-[360px]" : "aspect-video"}`}>
+        <div data-project-gallery data-image-layout={layout} className={`relative group w-full rounded-2xl overflow-hidden bg-neutral-100 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 shadow-2xl ${layout === "portrait" ? "mx-auto aspect-[45/101] max-w-[min(360px,32svh)] xl:max-w-[360px]" : "aspect-video"}`}>
             <AnimatePresence initial={false} custom={direction}>
                 <motion.div
                     key={currentIndex}
@@ -91,7 +91,7 @@ export function ProjectCarousel({ images, alt, layout }: ProjectCarouselProps) {
                     <button
                         type="button"
                         aria-label="Previous screenshot"
-                        className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full bg-black/10 dark:bg-white/10 backdrop-blur-md border border-black/20 dark:border-white/20 text-neutral-800 dark:text-neutral-200 opacity-100 md:opacity-0 md:group-hover:opacity-100 focus-visible:opacity-100 transition-opacity hover:bg-black/20 dark:hover:bg-white/20"
+                        className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-2.5 rounded-full bg-black/10 dark:bg-white/10 backdrop-blur-md border border-black/20 dark:border-white/20 text-neutral-800 dark:text-neutral-200 opacity-100 md:opacity-0 md:group-hover:opacity-100 focus-visible:opacity-100 transition-opacity hover:bg-black/20 dark:hover:bg-white/20"
                         onClick={() => paginate(-1)}
                     >
                         <ChevronLeft className="w-6 h-6" />
@@ -99,7 +99,7 @@ export function ProjectCarousel({ images, alt, layout }: ProjectCarouselProps) {
                     <button
                         type="button"
                         aria-label="Next screenshot"
-                        className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full bg-black/10 dark:bg-white/10 backdrop-blur-md border border-black/20 dark:border-white/20 text-neutral-800 dark:text-neutral-200 opacity-100 md:opacity-0 md:group-hover:opacity-100 focus-visible:opacity-100 transition-opacity hover:bg-black/20 dark:hover:bg-white/20"
+                        className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-2.5 rounded-full bg-black/10 dark:bg-white/10 backdrop-blur-md border border-black/20 dark:border-white/20 text-neutral-800 dark:text-neutral-200 opacity-100 md:opacity-0 md:group-hover:opacity-100 focus-visible:opacity-100 transition-opacity hover:bg-black/20 dark:hover:bg-white/20"
                         onClick={() => paginate(1)}
                     >
                         <ChevronRight className="w-6 h-6" />

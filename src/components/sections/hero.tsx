@@ -44,7 +44,7 @@ export function Hero() {
     const morphingTexts = t.raw("morphingTexts");
 
     return (
-        <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-4 sm:px-6">
+        <section className="relative flex min-h-[calc(100svh-4rem)] items-center justify-center overflow-hidden px-4 py-20 sm:px-6 xl:min-h-screen xl:py-0">
             {/* Main Content */}
             <motion.div
                 variants={containerVariants}
@@ -52,29 +52,29 @@ export function Hero() {
                 animate="visible"
                 className="max-w-[1400px] mx-auto w-full relative z-10"
             >
-                <div className="flex flex-col lg:flex-row items-center justify-center gap-9 sm:gap-14 lg:gap-20">
+                <div className="flex flex-col xl:flex-row items-center justify-center gap-9 sm:gap-14 xl:gap-20">
                     {/* Left Column - Name */}
-                    <motion.div variants={itemVariants} className="text-center lg:text-right flex-1 w-full lg:min-w-0">
-                        <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold tracking-tighter text-neutral-900 dark:text-white break-words">
+                    <motion.div variants={itemVariants} className="text-center xl:text-right flex-1 w-full xl:min-w-0">
+                        <h1 className="text-5xl sm:text-6xl md:text-7xl xl:text-9xl font-bold tracking-tighter text-neutral-900 dark:text-white break-words">
                             {t("title")}
                         </h1>
-                        <p className="text-sm sm:text-base md:text-xl lg:text-2xl text-neutral-600 dark:text-neutral-300 mt-3 sm:mt-4 font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase">
+                        <p className="text-sm sm:text-base md:text-xl xl:text-2xl text-neutral-600 dark:text-neutral-300 mt-3 sm:mt-4 font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                             {t("role")}
                         </p>
                     </motion.div>
 
                     {/* Right Column - Morphing Sentence */}
-                    <motion.div variants={itemVariants} className="flex-1 w-full lg:min-w-0 flex justify-center lg:justify-start overflow-visible">
+                    <motion.div variants={itemVariants} className="flex-1 w-full xl:min-w-0 flex justify-center xl:justify-start overflow-visible">
                         <div className="flex flex-col items-start gap-0 sm:gap-2 pl-4 sm:pl-0">
-                            <span className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-apple text-[#5e7563]/55 dark:text-[#d7e2d3]/55 shrink-0 italic -mb-4 sm:-mb-8 lg:-mb-14 -ml-4 sm:-ml-8 lg:-ml-12 transition-colors duration-300">
+                            <span className="text-5xl sm:text-6xl md:text-7xl xl:text-9xl font-apple text-[#5e7563]/55 dark:text-[#d7e2d3]/55 shrink-0 italic -mb-4 sm:-mb-8 xl:-mb-14 -ml-4 sm:-ml-8 xl:-ml-12 transition-colors duration-300">
                                 {t("iBuild")}
                             </span>
-                            <div className="h-[50px] sm:h-[60px] md:h-[75px] lg:h-[90px] w-[280px] sm:w-[400px] lg:w-[600px] flex items-center justify-start overflow-visible">
+                            <div className="h-[50px] sm:h-[60px] md:h-[75px] xl:h-[90px] w-[280px] sm:w-[400px] xl:w-[600px] flex items-center justify-start overflow-visible">
                                 <GooeyText
                                     texts={morphingTexts}
                                     morphTime={1}
                                     cooldownTime={2}
-                                    className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight"
+                                    className="text-4xl sm:text-5xl md:text-6xl xl:text-8xl font-bold leading-tight"
                                     textClassName="brand-gradient text-left leading-tight"
                                 />
                             </div>
@@ -86,7 +86,7 @@ export function Hero() {
                 {/* Description */}
                 <motion.p
                     variants={itemVariants}
-                    className="text-sm sm:text-base md:text-lg text-neutral-700 dark:text-neutral-300 max-w-2xl mx-auto leading-relaxed mt-8 sm:mt-12 lg:mt-16 text-center px-4"
+                    className="text-sm sm:text-base md:text-lg text-neutral-700 dark:text-neutral-300 max-w-2xl mx-auto leading-relaxed mt-8 sm:mt-12 xl:mt-16 text-center px-4"
                 >
                     {t("description")}
                 </motion.p>
@@ -94,7 +94,7 @@ export function Hero() {
                 {/* CTA Button */}
                 <motion.div
                     variants={itemVariants}
-                    className="mt-8 sm:mt-10 lg:mt-12 text-center"
+                    className="mt-8 sm:mt-10 xl:mt-12 text-center"
                 >
                     <motion.div
                         whileHover={{ scale: 1.05 }}

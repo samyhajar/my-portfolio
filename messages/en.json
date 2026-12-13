@@ -55,6 +55,10 @@
         "downloadResume": "Download Resume"
     },
     "Projects": {
+        "completedWork": "Completed",
+        "developmentWork": "In development",
+        "projectStatus": "Project status",
+        "latestFirst": "Latest first",
         "selectedWorks": "Selected Works",
         "featured": "Featured",
         "projects": "Projects",
@@ -270,6 +274,86 @@
             "outcomes": [
                 "Built a shared SvelteKit workspace and service-status interface",
                 "Organized AI, storage, database, and container services with Compose"
+            ]
+        },
+        "released": "Released",
+        "pastWork": "Past work",
+        "widgeter": {
+            "description": "A Flutter messaging app for sharing notes, drawings, and photos through iOS home-screen widgets.",
+            "longDescription": "Widgeter connects a Flutter messaging app with an iOS WidgetKit extension. The implementation includes accounts, friend requests, conversations, and a message studio for text, drawings, and photos. Supabase provides accounts and message data, while a shared app group passes received messages to the SwiftUI widget. The app is in development.",
+            "role": "Mobile Developer",
+            "challenges": [
+                "Sharing received messages between Flutter and the native iOS widget",
+                "Supporting text, drawings, and photos in one message composer"
+            ],
+            "outcomes": [
+                "Implemented friend, conversation, and message-composition interfaces",
+                "Built a SwiftUI widget extension and shared message-data integration"
+            ]
+        },
+        "django-invoice-generator": {
+            "description": "An invoicing application with client and project management, PDF exports, and document archiving.",
+            "longDescription": "A Django invoicing application that organizes clients, projects, invoice items, and company profiles. It generates invoice PDFs with WeasyPrint and organizes documents by client and project. The implementation includes tenant-aware models, a customized administration interface, and dedicated invoice and client screens.",
+            "role": "Backend & Application Developer",
+            "challenges": [
+                "Connecting invoice items, clients, projects, and reusable company details",
+                "Keeping generated documents and their archive structure consistent"
+            ],
+            "outcomes": [
+                "Implemented invoice, client, and project administration",
+                "Added invoice PDF generation and hierarchical document archiving"
+            ]
+        },
+        "hoppe-architekten": {
+            "description": "An architecture portfolio and Payload CMS for projects, image galleries, plans, team profiles, and publications.",
+            "longDescription": "An architecture website in development with separate Next.js and Payload applications. Structured project records include image galleries, architectural plans, categories, collaborators, and project details. The frontend reads this content from Payload, while dedicated collections manage team members and publications.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Modeling galleries, plans, collaborators, and architectural project information",
+                "Connecting an independently managed CMS to the public project catalogue"
+            ],
+            "outcomes": [
+                "Implemented architectural project, team, and publication collections",
+                "Connected project-list and detail pages to Payload content"
+            ]
+        },
+        "budgette": {
+            "description": "A personal budgeting app for income, expenses, category budgets, fixed costs, and savings allocation.",
+            "longDescription": "Budgette is a Next.js and Supabase application in development. Its dashboard brings together income, expenses, fixed costs, category budgets, and project-income summaries. Server actions support category allocation and budget adjustments, with dedicated screens for income, expenses, and account settings.",
+            "role": "Full Stack Developer",
+            "challenges": [
+                "Combining fixed expenses and flexible category allocations",
+                "Keeping income, expense, and budget views connected to the same account data"
+            ],
+            "outcomes": [
+                "Built income, expense, budget, and settings interfaces",
+                "Implemented category allocation and project-income summaries"
+            ]
+        },
+        "wp-customgpt": {
+            "description": "A collaboratively developed WordPress plugin for embedded AI chat, administration, and content synchronization.",
+            "longDescription": "A WordPress plugin developed collaboratively to connect website content with an embedded chat experience. It provides administration and license settings, frontend chat embedding, and styling controls. WordPress publication and deletion hooks notify the connected service when site content changes.",
+            "role": "Co-developer",
+            "challenges": [
+                "Connecting WordPress content changes to an external chat service",
+                "Integrating plugin administration, embedding, and appearance settings"
+            ],
+            "outcomes": [
+                "Co-developed the WordPress plugin and its administration integration",
+                "Implemented chat embedding and publication/deletion notifications"
+            ]
+        },
+        "franka-mavricek": {
+            "description": "A past musician-website project with an image-led homepage, media posts, and headless WordPress content.",
+            "longDescription": "A previous website project for musician Franka Mavriček, built with Next.js and headless WordPress. The source includes a photographic homepage, media and category pages, individual posts, and contact routes. GraphQL queries retrieve editorial content and images from WordPress. Presented as past work.",
+            "role": "Web Developer",
+            "challenges": [
+                "Combining a musician's visual identity with editable editorial content",
+                "Connecting WordPress posts, images, and categories to Next.js routes"
+            ],
+            "outcomes": [
+                "Built the musician homepage and media-page structure",
+                "Integrated WordPress content through GraphQL"
             ]
         }
     },

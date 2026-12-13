@@ -7,11 +7,11 @@ import { legalOwner } from "@/lib/legal-content";
 
 export function ProjectLinks({ project, compact = false }: { project: Project; compact?: boolean }) {
     const t = useTranslations("ProjectDetail");
-    const className = "inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card px-4 text-sm font-medium text-card-foreground transition-colors hover:border-brand hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand";
+    const className = `inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card font-medium text-card-foreground transition-colors hover:border-brand hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand ${compact ? "w-full min-w-0 px-3 text-xs xl:w-auto xl:px-4 xl:text-sm" : "px-4 text-sm"}`;
     const sourceLabel = project.sourceVisibility === "private" ? t("privateRepository") : t("repository");
 
     return (
-        <div data-project-links className="flex flex-wrap items-center gap-2">
+        <div data-project-links className={`flex flex-wrap items-center gap-2 ${compact ? "min-w-0" : ""}`}>
             {project.demo && (
                 <a href={project.demo} target="_blank" rel="noopener noreferrer" aria-label={`${t("visitSite")}: ${project.title}`} className={className}>
                     <ExternalLink aria-hidden="true" className="h-4 w-4 shrink-0" />{t("visitSite")}

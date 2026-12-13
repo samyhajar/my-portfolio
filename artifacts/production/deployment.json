@@ -1,23 +1,17 @@
-﻿{
-    "id":  "dpl_GvxGQS5kqAenDDz3NnR1P3QfdBoM",
-    "url":  "my-portfolio-mi9f602xj-aaronfaustfield-gmailcoms-projects.vercel.app",
-    "target":  "production",
-    "readyState":  "READY",
-    "aliases":  [
-                    "my-portfolio-rust-eight-12.vercel.app",
-                    "my-portfolio-aaronfaustfield-gmailcoms-projects.vercel.app"
-                ],
-    "duration":  {
-                     "startTime":  1793196798151,
-                     "endTime":  1793196884900,
-                     "endTimeCapped":  1793196884900,
-                     "timeToReady":  35095,
-                     "timeToContainerExit":  86749,
-                     "timeToContainerExitCapped":  86749,
-                     "timeForBilling":  120000,
-                     "cpuTimeForBilling":  240000
-                 },
-    "sourceBranch":  "feature/green-project-showcase",
-    "sourceBase":  "7b70f64aab2f77ea08f538f36d218b04d5525173",
-    "workingTreeChanges":  true
+{
+  "id": "dpl_AsxpHkrxZTnJwfZVD53sqCC3k6hQ",
+  "url": "my-portfolio-frvjri6ov-aaronfaustfield-gmailcoms-projects.vercel.app",
+  "target": "production",
+  "readyState": "READY",
+  "aliases": [
+    "my-portfolio-rust-eight-12.vercel.app",
+    "my-portfolio-aaronfaustfield-gmailcoms-projects.vercel.app"
+  ],
+  "duration": {
+    "startTime": 1793215855507,
+    "timeToReady": 32410
+  },
+  "sourceBranch": "feature/green-project-showcase",
+  "sourceBase": "fb30b5d5d10b0040a7370b5d4fad8180a58cbfa5",
+  "workingTreeChanges": true
 }

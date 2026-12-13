@@ -8,7 +8,7 @@
     "first production session connects to presence",
     "another browser session increments the live count",
     "both sessions see the same visitor count",
-    "live counter does not overlap desktop navigation",
+    "live counter does not overlap compact tablet navigation",
     "closing the second session decrements the count",
     "presence authorization returns 200",
     "revoking consent removes the counter",

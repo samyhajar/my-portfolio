@@ -48,9 +48,9 @@ try {
 
     await first.setViewportSize({ width: 1024, height: 1000 });
     await first.screenshot({ path: "artifacts/production/presence-1024.png" });
-    const navigation = await first.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Contact", exact: true }).boundingBox();
+    const navigation = await first.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Samy Hajar", exact: true }).boundingBox();
     const counter = await first.locator('nav [data-slot="badge"][aria-label]').boundingBox();
-    check("live counter does not overlap desktop navigation", navigation.x + navigation.width <= counter.x);
+    check("live counter does not overlap compact tablet navigation", navigation.x + navigation.width <= counter.x && await first.getByRole("button", { name: "Open menu", exact: true }).isVisible());
 
     await secondContext.close();
     await first.waitForFunction(joined => {
@@ -61,7 +61,7 @@ try {
     check("closing the second session decrements the count", true);
     check("presence authorization returns 200", report.authStatuses.length > 0 && report.authStatuses.every(status => status === 200));
 
-    await first.getByRole("button", { name: "Open cookie settings", exact: true }).click();
+    await first.locator("footer").getByRole("button", { name: "Cookie settings", exact: true }).click();
     await first.getByRole("button", { name: "Only necessary", exact: true }).click();
     await first.locator('nav [data-slot="badge"][aria-label]').waitFor({ state: "detached" });
     check("revoking consent removes the counter", true);

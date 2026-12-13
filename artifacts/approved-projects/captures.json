@@ -1,0 +1,44 @@
+[
+  {
+    "name": "franka-home",
+    "url": "http://127.0.0.1:3223/",
+    "title": "Welcome to Franka",
+    "notes": "Unchanged historical Next.js homepage and original project photograph."
+  },
+  {
+    "name": "hoppe-home",
+    "url": "http://127.0.0.1:3224/",
+    "title": "",
+    "notes": "Actual development frontend with an empty local CMS response; no architectural projects invented."
+  },
+  {
+    "name": "budgette-dashboard",
+    "url": "http://127.0.0.1:3222/dashboard",
+    "title": "budgette",
+    "notes": "Actual dashboard with synthetic category, salary, and fixed-cost records served only from local fixtures."
+  },
+  {
+    "name": "django-invoices",
+    "url": "http://127.0.0.1:3225/dashboard/invoices/",
+    "title": "Invoices - InvoiceGen",
+    "notes": "Actual invoice list with fictional clients and invoices in an isolated SQLite database. PDF generation not exercised."
+  },
+  {
+    "name": "wp-customgpt-settings",
+    "url": "http://127.0.0.1:3226/wp-admin/admin.php?page=my-plugin-license-key",
+    "title": "License Key ‹ WP-CustomGPT Preview — WordPress",
+    "notes": "Original plugin settings in isolated WordPress. Original missing placeholder logo/avatar hidden for capture. No real license or hosted service."
+  },
+  {
+    "name": "widgeter-login",
+    "url": "http://127.0.0.1:3227/",
+    "title": "Widgeter",
+    "notes": "Original Flutter login with local-only entry point; no hosted account."
+  },
+  {
+    "name": "widgeter-compose",
+    "url": "http://127.0.0.1:3227/",
+    "title": "Widgeter",
+    "notes": "Original Flutter composer route, no message sent. Native iOS widget not exercised."
+  }
+]

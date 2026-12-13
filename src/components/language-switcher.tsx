@@ -37,7 +37,7 @@ export function LanguageSwitcher() {
                 <Button
                     variant="ghost"
                     size="icon"
-                    className="relative rounded-full w-10 h-10 group hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-all duration-300"
+                    className="relative rounded-full w-11 h-11 group hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-all duration-300"
                 >
                     <motion.div
                         animate={{ rotate: open ? 180 : 0 }}

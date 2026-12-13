@@ -55,6 +55,10 @@
         "downloadResume": "Télécharger le CV"
     },
     "Projects": {
+        "completedWork": "Terminés",
+        "developmentWork": "En développement",
+        "projectStatus": "État des projets",
+        "latestFirst": "Les plus récents d’abord",
         "selectedWorks": "Travaux Sélectionnés",
         "featured": "Sélectionnés",
         "projects": "Projets",
@@ -270,6 +274,86 @@
             "outcomes": [
                 "Développement d’un espace SvelteKit et d’une vue de statut",
                 "Organisation des services IA, stockage, bases et conteneurs avec Compose"
+            ]
+        },
+        "released": "Publié",
+        "pastWork": "Travail passé",
+        "widgeter": {
+            "description": "Une application Flutter pour partager des notes, dessins et photos sur des widgets iOS.",
+            "longDescription": "Widgeter relie une messagerie Flutter à une extension WidgetKit native. Le projet comprend les comptes, les demandes d’amis, les conversations et un éditeur de textes, dessins et photos. Supabase gère les comptes et les messages ; un groupe partagé transmet les contenus reçus au widget SwiftUI. L’application est en développement.",
+            "role": "Développeur mobile",
+            "challenges": [
+                "Partager les messages entre Flutter et le widget iOS natif",
+                "Réunir textes, dessins et photos dans un même éditeur"
+            ],
+            "outcomes": [
+                "Interfaces de contacts, conversations et composition réalisées",
+                "Extension SwiftUI et partage des données de messages intégrés"
+            ]
+        },
+        "django-invoice-generator": {
+            "description": "Une application de facturation avec gestion des clients et projets, export PDF et archivage.",
+            "longDescription": "Une application Django pour organiser clients, projets, lignes de facture et profils d’entreprise. WeasyPrint produit les PDF, classés par client et projet. Le projet comprend des modèles liés aux espaces clients, une administration personnalisée et des écrans dédiés aux factures et clients.",
+            "role": "Développeur backend et application",
+            "challenges": [
+                "Relier les lignes de facture aux clients, projets et données d’entreprise",
+                "Maintenir la cohérence des PDF et de leur classement"
+            ],
+            "outcomes": [
+                "Gestion des factures, clients et projets réalisée",
+                "Génération PDF et archivage hiérarchique ajoutés"
+            ]
+        },
+        "hoppe-architekten": {
+            "description": "Un portfolio d’architecture et un CMS Payload pour projets, galeries, plans, équipe et publications.",
+            "longDescription": "Un site d’architecture en développement avec des applications Next.js et Payload séparées. Les projets structurés comprennent galeries, plans, catégories, collaborateurs et informations techniques. Le frontend lit les contenus depuis Payload ; des collections dédiées gèrent l’équipe et les publications.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Structurer les galeries, plans et informations des projets d’architecture",
+                "Relier un CMS indépendant au catalogue public"
+            ],
+            "outcomes": [
+                "Collections de projets, équipe et publications réalisées",
+                "Pages de liste et de détail connectées à Payload"
+            ]
+        },
+        "budgette": {
+            "description": "Une application de budget pour revenus, dépenses, catégories, charges fixes et épargne.",
+            "longDescription": "Budgette est une application Next.js et Supabase en développement. Son tableau de bord réunit revenus, dépenses, charges fixes, budgets par catégorie et revenus de projets. Les actions serveur prennent en charge la répartition et les ajustements du budget, avec des pages dédiées aux revenus, dépenses et paramètres.",
+            "role": "Développeur full stack",
+            "challenges": [
+                "Associer charges fixes et répartition flexible par catégorie",
+                "Relier les vues de revenus, dépenses et budgets aux mêmes données"
+            ],
+            "outcomes": [
+                "Interfaces de revenus, dépenses, budgets et paramètres créées",
+                "Répartition par catégorie et synthèses des revenus de projets réalisées"
+            ]
+        },
+        "wp-customgpt": {
+            "description": "Un plugin WordPress développé en collaboration pour le chat IA et la synchronisation des contenus.",
+            "longDescription": "Un plugin WordPress développé en collaboration pour relier les contenus d’un site à un chat intégré. Il propose une administration, des paramètres de licence, l’intégration du chat et des réglages visuels. Des hooks WordPress notifient le service connecté lors de la publication ou de la suppression de contenus.",
+            "role": "Codéveloppeur",
+            "challenges": [
+                "Relier les modifications WordPress à un service de chat externe",
+                "Intégrer administration, insertion du chat et réglages visuels"
+            ],
+            "outcomes": [
+                "Plugin WordPress et intégration d’administration codéveloppés",
+                "Chat intégré et notifications de publication et suppression réalisés"
+            ]
+        },
+        "franka-mavricek": {
+            "description": "Un ancien projet de site de musicienne avec une page d’accueil photographique et WordPress headless.",
+            "longDescription": "Un ancien projet de site pour la musicienne Franka Mavriček, réalisé avec Next.js et WordPress headless. Le code comprend une page d’accueil photographique, des pages médias et catégories, des articles et des routes de contact. GraphQL récupère les contenus et images WordPress. Présenté comme un travail passé.",
+            "role": "Développeur web",
+            "challenges": [
+                "Associer l’identité visuelle d’une musicienne à des contenus éditables",
+                "Relier articles, images et catégories WordPress aux routes Next.js"
+            ],
+            "outcomes": [
+                "Page d’accueil et structure des pages médias réalisées",
+                "Contenus WordPress intégrés avec GraphQL"
             ]
         }
     },

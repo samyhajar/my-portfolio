@@ -1,10 +1,13 @@
 import { additionalProjects } from "./additional-projects";
+import { approvedProjects } from "./approved-projects";
 
 export const PROJECT_STATUS_LABELS = {
   "in-development": "inDevelopment",
   prototype: "prototype",
   "early-access": "earlyAccess",
   staging: "staging",
+  released: "released",
+  "past-work": "pastWork",
 } as const;
 
 export interface Project {
@@ -22,6 +25,7 @@ export interface Project {
   demo?: string;
   featured: boolean;
   year: string;
+  lastWorkedOn?: string;
   role: string;
   technologies: string[];
   challenges?: string[];
@@ -33,6 +37,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: "osfs-formation",
+    lastWorkedOn: "2026-07-18",
     title: "OSFS Formation Portal",
     description: "International digital learning and resource platform for global religious formation",
     longDescription: "A comprehensive digital formation platform developed for the Oblates of St. Francis de Sales. The portal serves as a global hub for spiritual growth, providing localized resources, curriculum management, and community connection tools. Built with a focus on ease of use and high performance, it supports a diverse international community with varying levels of digital literacy.",
@@ -92,6 +97,7 @@ export const projects: Project[] = [
   },
   {
     slug: "werkzeugkiste",
+    lastWorkedOn: "2026-09-15",
     title: "Die digitale Werkzeugkiste",
     description: "Advanced LMS for social inclusion with automated PDF certificate generation and progression tracking.",
     longDescription: "A robust digital learning platform developed for 'arbeit plus'. It features automated module certificate creation using PDFKit, granular lesson progression tracking, interactive quizzes, and a comprehensive admin backend for dynamic module management. Built to empower job seekers through digital literacy.",
@@ -123,6 +129,7 @@ export const projects: Project[] = [
   },
   {
     slug: "corked",
+    lastWorkedOn: "2026-10-27",
     title: "Corked",
     description: "An iOS and Android app for recipes, wine scanning, pairings, and a personal cellar. Currently in development.",
     longDescription: "Corked is an ongoing Flutter application for iOS and Android, bringing recipe generation, wine-label scanning, food and wine pairings, grocery lists, and cellar management into one mobile experience. The app uses Supabase for authentication, storage, and data, with Riverpod for state management. The previews are full-resolution captures of the actual Android app at its normal display and font scale.",
@@ -152,6 +159,7 @@ export const projects: Project[] = [
   },
   {
     slug: "liemarie",
+    lastWorkedOn: "2026-07-02",
     title: "liemarie - Photography Portfolio",
     description: "An image-led photography portfolio with reportages, personal projects, portraits, and a custom editorial CMS.",
     longDescription: "A photography portfolio built around full-screen imagery and editorial galleries. The site presents reportages, personal projects, and portraits, with dedicated project pages and content management for images, ordering, and publication. The verified project is the liemarie site deployed at lisa-blue.vercel.app, built with Next.js, React, and Supabase. Its previews are direct captures of the running website.",
@@ -177,6 +185,7 @@ export const projects: Project[] = [
   },
   {
     slug: "payload-ai-assistant",
+    lastWorkedOn: "2026-09-29",
     title: "Payload AI Assistant",
     description: "An embedded Payload chat assistant for finding records, preparing collection changes, and generating KPI reports.",
     longDescription: "An AI assistant embedded in Payload CMS administration. It discovers enabled collections, searches records, and prepares create or update proposals that the user reviews before saving. The same chat generates KPI reports from deterministic event and registration calculations, including comparison periods. Its interface stays aware of the current collection or record and presents structured results, confirmation cards, and saved reports.",
@@ -202,6 +211,7 @@ export const projects: Project[] = [
     gallery: ["/projects/payload-assistant-search.png", "/projects/payload-assistant-proposal.png", "/projects/payload-assistant-report.png"]
   },
   ...additionalProjects,
+  ...approvedProjects,
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {

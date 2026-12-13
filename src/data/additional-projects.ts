@@ -3,6 +3,7 @@ import type { Project } from "./projects";
 export const additionalProjects: Project[] = [
   {
     slug: "arbeit-plus-crm",
+    lastWorkedOn: "2026-10-20",
     title: "arbeit plus CRM",
     description: "A custom CRM for organizations, people, events, email communication, and invoicing.",
     longDescription: "A self-hosted CRM built around the workflows of arbeit plus. Custom Payload screens connect organizations, people, tags, and events, with searchable records and combined filters. The communication workflow includes a rich-text email composer, recipient selection, attachments, confirmation, and message history. The codebase also includes PDF invoicing and deployment migrations.",
@@ -20,6 +21,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "uppilot",
+    lastWorkedOn: "2026-10-19",
     title: "UpPilot",
     description: "A monthly-close workspace for accounting teams, client documents, requests, and review.",
     longDescription: "UpPilot brings accounting firms and their clients into a shared monthly-close workflow. The application includes client workspaces, document uploads, reusable close templates, task and review states, and firm/team administration. Its current pilot also includes subscription and staff-seat management with provider-hosted billing in test mode.",
@@ -38,6 +40,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "besho-tattoo",
+    lastWorkedOn: "2026-03-22",
     title: "Besho Tattoo - Think Before You Ink",
     description: "An artist portfolio and booking website with tattoo galleries, availability, and studio administration.",
     longDescription: "A website for Besho Tattoo that combines an image-led artist portfolio with booking and studio management. Visitors can browse tattoos, designs, and art, discover events, and choose available appointment slots. The custom dashboard manages appointments, availability, clients, gallery content, products, and editable site content.",
@@ -55,6 +58,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "lenus-pharma",
+    lastWorkedOn: "2026-07-01",
     title: "Lenus Pharma - Event Quiz",
     description: "A touch-friendly trade-show quiz with participant registration, results, and marketing integration.",
     longDescription: "A branded touchscreen quiz application for Lenus Pharma events. The interface guides visitors from a welcome screen through registration and quiz questions to a result screen. Supabase stores quiz content and sessions, an administration area supports results and exports, and the code integrates marketing consent and Omnisend audience workflows.",
@@ -72,6 +76,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "mia-cms",
+    lastWorkedOn: "2026-09-20",
     title: "MIA - Animal Encounters",
     description: "An editorial website with an animal catalogue, Payload CMS, and a guided inquiry workflow.",
     longDescription: "A German-language website for animal-assisted encounters. Payload manages editorial pages, animal categories and profiles, imagery, and inquiry options. Visitors can explore the catalogue and prepare a non-binding inquiry; the backend stores submissions and queues notifications. The current preview uses explicitly labelled demonstration content.",
@@ -90,6 +95,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "payload-ai-platform",
+    lastWorkedOn: "2026-09-30",
     title: "Payload AI - Service Platform",
     description: "The hosted workspace and service layer for Payload AI, with API keys, usage credits, and billing.",
     longDescription: "A separate control-plane application for the Payload AI Assistant product. It combines the public product website and documentation with authenticated workspace administration, API-key management, a hosted AI gateway, and usage accounting. Credit reservations and ledger entries coordinate provider usage, while Lemon Squeezy webhooks synchronize test-mode subscriptions and credit packs.",
@@ -108,6 +114,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "bigboss",
+    lastWorkedOn: "2026-08-07",
     title: "BigBoss - Agency Platform",
     description: "An agency workspace for clients, projects, CRM configuration blueprints, and operational history.",
     longDescription: "BigBoss is an internal agency-platform prototype built with Next.js and Payload. Its project-first workspace brings together clients, projects, application configuration, templates, users, documents, and audit history. The first phase focuses on configuration and management; it does not represent automatic provisioning of production CRM infrastructure.",
@@ -127,6 +134,7 @@ export const additionalProjects: Project[] = [
   },
   {
     slug: "thoughts",
+    lastWorkedOn: "2025-06-13",
     title: "Thoughts - Journaling PWA",
     description: "A personal-journaling prototype with writing, calendar views, voice input, and client-side encryption.",
     longDescription: "Thoughts is a personal-journaling PWA prototype with entry management, a writing workspace, calendar navigation, and account settings. The source includes browser speech-recognition support and journal services that use AES-GCM encryption helpers before storage. The portfolio capture shows its actual sign-in interface; a live authenticated journaling service is not presented as verified.",
